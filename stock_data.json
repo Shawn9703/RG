@@ -5,14 +5,14 @@
       "id": 0,
       "name": "中国平安",
       "div": 2.73,
-      "ma250": 57.06,
-      "price": 56.26,
+      "ma250": 56.06,
+      "price": 53.98,
       "boll": {
-        "up_price": 59.38,
-        "mid_price": 53.13,
-        "low_price": 46.87
+        "up_price": 57.23,
+        "mid_price": 51.80,
+        "low_price": 46.38
       },
-      "boll_month_mid": 54.73,
+      "boll_month_mid": 53.58,
       "grids": [
         {
           "price": 78,
@@ -56,22 +56,22 @@
         }
       ],
       "hold_qty": 100,
-      "market_val": 5585,
-      "hold_cost": 53.811,
+      "market_val": 5398,
+      "hold_cost": 52.831,
       "summary": ""
     },
     {
       "id": 1,
       "name": "中国核电",
       "div": 0.18,
-      "ma250": 8.75,
-      "price": 9.03,
+      "ma250": 8.76,
+      "price": 8.91,
       "boll": {
-        "up_price": 9.13,
-        "mid_price": 8.86,
+        "up_price": 9.16,
+        "mid_price": 8.87,
         "low_price": 8.59
       },
-      "boll_month_mid": 8.83,
+      "boll_month_mid": 8.82,
       "grids": [
         {
           "price": 10.48,
@@ -99,22 +99,22 @@
         }
       ],
       "hold_qty": 3000,
-      "market_val": 27240,
-      "hold_cost": 8.084,
+      "market_val": 26730,
+      "hold_cost": 8.085,
       "summary": ""
     },
     {
       "id": 2,
       "name": "云铝股份",
       "div": 1.5,
-      "ma250": 27.15,
-      "price": 29.03,
+      "ma250": 27.55,
+      "price": 26.77,
       "boll": {
-        "up_price": 33.17,
-        "mid_price": 27.10,
-        "low_price": 21.03
+        "up_price": 30.57,
+        "mid_price": 26.36,
+        "low_price": 22.14
       },
-      "boll_month_mid": 23.25,
+      "boll_month_mid": 23.24,
       "grids": [
         {
           "price": 37.50,
@@ -141,21 +141,21 @@
           "yield": 6.53
         }
       ],
-      "hold_qty": 500,
-      "market_val": 13475,
-      "hold_cost": 25.322,
+      "hold_qty": 600,
+      "market_val": 16062,
+      "hold_cost": 25.518,
       "summary": ""
     },
     {
       "id": 3,
       "name": "国电电力",
       "div": 0.241,
-      "ma250": 4.93,
-      "price": 5.31,
+      "ma250": 4.95,
+      "price": 5.25,
       "boll": {
-        "up_price": 5.22,
-        "mid_price": 4.86,
-        "low_price": 4.41
+        "up_price": 5.46,
+        "mid_price": 4.95,
+        "low_price": 4.43
       },
       "boll_month_mid": 4.68,
       "grids": [
@@ -209,14 +209,14 @@
       "id": 4,
       "name": "海尔智家",
       "div": 1.16071,
-      "ma250": 22.96,
-      "price": 21.30,
+      "ma250": 22.78,
+      "price": 19.89,
       "boll": {
-        "up_price": 22.24,
-        "mid_price": 20.32,
-        "low_price": 18.39
+        "up_price": 22.28,
+        "mid_price": 20.36,
+        "low_price": 18.43
       },
-      "boll_month_mid": 23.18,
+      "boll_month_mid": 23.07,
       "grids": [
         {
           "price": 33.1631,
@@ -259,23 +259,23 @@
           "yield": 5.9
         }
       ],
-      "hold_qty": 500,
-      "market_val": 10650,
-      "hold_cost": 20.844,
+      "hold_qty": 700,
+      "market_val": 13923,
+      "hold_cost": 20.774,
       "summary": ""
     },
     {
       "id": 5,
       "name": "双汇发展",
       "div": 1.45,
-      "ma250": 25.39,
-      "price": 23.89,
+      "ma250": 25.35,
+      "price": 23.26,
       "boll": {
-        "up_price": 28.04,
-        "mid_price": 24.99,
-        "low_price": 21.94
+        "up_price": 26.46,
+        "mid_price": 24.35,
+        "low_price": 22.24
       },
-      "boll_month_mid": 24.73,
+      "boll_month_mid": 24.68,
       "grids": [
         {
           "price": 41.4286,
@@ -318,23 +318,23 @@
           "yield": 6.61
         }
       ],
-      "hold_qty": 700,
-      "market_val": 16842,
-      "hold_cost": 24.589,
+      "hold_qty": 600,
+      "market_val": 13956,
+      "hold_cost": 24.668,
       "summary": ""
     },
     {
       "id": 6,
       "name": "伊利股份",
       "div": 1.38,
-      "ma250": 26.14,
-      "price": 26.45,
+      "ma250": 26.13,
+      "price": 26.65,
       "boll": {
-        "up_price": 27.72,
-        "mid_price": 25.80,
-        "low_price": 23.88
+        "up_price": 27.75,
+        "mid_price": 25.92,
+        "low_price": 24.09
       },
-      "boll_month_mid": 26.32,
+      "boll_month_mid": 26.31,
       "grids": [
         {
           "price": 39.4286,
@@ -381,23 +381,23 @@
           "yield": 6.6
         }
       ],
-      "hold_qty": 200,
-      "market_val": 5372,
-      "hold_cost": 24.757,
+      "hold_qty": 0,
+      "market_val": 0,
+      "hold_cost": 0,
       "summary": ""
     },
     {
       "id": 7,
       "name": "招商银行",
       "div": 2.016,
-      "ma250": 38.75,
-      "price": 41.00,
+      "ma250": 38.76,
+      "price": 41.04,
       "boll": {
-        "up_price": 40.96,
-        "mid_price": 37.81,
-        "low_price": 35.65
+        "up_price": 42.20,
+        "mid_price": 38.33,
+        "low_price": 34.46
       },
-      "boll_month_mid": 39.05,
+      "boll_month_mid": 39.01,
       "grids": [
         {
           "price": 43.8261,
@@ -449,14 +449,14 @@
       "id": 8,
       "name": "东阿阿胶",
       "div": 2.7055823,
-      "ma250": 48.06,
-      "price": 46.71,
+      "ma250": 48.02,
+      "price": 45.60,
       "boll": {
-        "up_price": 53.98,
-        "mid_price": 48.49,
-        "low_price": 43.00
+        "up_price": 53.07,
+        "mid_price": 47.71,
+        "low_price": 42.35
       },
-      "boll_month_mid": 48.84,
+      "boll_month_mid": 48.69,
       "grids": [
         {
           "price": 60.05,
@@ -488,12 +488,12 @@
       "id": 9,
       "name": "华能国际",
       "div": 0.37,
-      "ma250": 7.12,
-      "price": 7.04,
+      "ma250": 7.11,
+      "price": 6.79,
       "boll": {
-        "up_price": 8.02,
-        "mid_price": 7.08,
-        "low_price": 6.13
+        "up_price": 8.01,
+        "mid_price": 7.10,
+        "low_price": 6.20
       },
       "boll_month_mid": 6.88,
       "grids": [
@@ -539,7 +539,7 @@
         }
       ],
       "hold_qty": 400,
-      "market_val": 2712,
+      "market_val": 2716,
       "hold_cost": 6.753,
       "summary": ""
     },
@@ -547,14 +547,14 @@
       "id": 10,
       "name": "长江电力",
       "div": 1,
-      "ma250": 26.75,
-      "price": 28.05,
+      "ma250": 26.80,
+      "price": 28.10,
       "boll": {
-        "up_price": 29.30,
-        "mid_price": 27.18,
-        "low_price": 25.05
+        "up_price": 29.56,
+        "mid_price": 27.48,
+        "low_price": 25.39
       },
-      "boll_month_mid": 26.92,
+      "boll_month_mid": 26.91,
       "grids": [
         {
           "price": 28.30,
@@ -586,14 +586,14 @@
       "id": 11,
       "name": "中远海控",
       "div": 0.77,
-      "ma250": 14.53,
-      "price": 16.54,
+      "ma250": 14.61,
+      "price": 16.71,
       "boll": {
-        "up_price": 16.88,
-        "mid_price": 14.61,
-        "low_price": 12.34
+        "up_price": 17.44,
+        "mid_price": 15.00,
+        "low_price": 12.56
       },
-      "boll_month_mid": 14.15,
+      "boll_month_mid": 14.18,
       "grids": [
         {
           "price": 22,
@@ -649,14 +649,14 @@
       "id": 12,
       "name": "中国石油",
       "div": 0.47,
-      "ma250": 10.13,
-      "price": 11.32,
+      "ma250": 9.99,
+      "price": 10.67,
       "boll": {
-        "up_price": 12.32,
-        "mid_price": 10.58,
-        "low_price": 8.85
+        "up_price": 11.81,
+        "mid_price": 10.25,
+        "low_price": 8.68
       },
-      "boll_month_mid": 9.44,
+      "boll_month_mid": 9.17,
       "grids": [
         {
           "price": 13.4286,
@@ -699,23 +699,23 @@
           "yield": 5.5
         }
       ],
-      "hold_qty": 0,
-      "market_val": 0,
-      "hold_cost": 0,
+      "hold_qty": 200,
+      "market_val": 2134,
+      "hold_cost": 10.455,
       "summary": ""
     },
     {
       "id": 13,
       "name": "中国海油",
       "div": 1.45,
-      "ma250": 31.60,
-      "price": 34.18,
+      "ma250": 31.99,
+      "price": 33.54,
       "boll": {
-        "up_price": 39.64,
-        "mid_price": 32.86,
-        "low_price": 26.09
+        "up_price": 37.46,
+        "mid_price": 32.19,
+        "low_price": 26.91
       },
-      "boll_month_mid": 29.43,
+      "boll_month_mid": 29.44,
       "grids": [
         {
           "price": 41.4286,
@@ -767,14 +767,14 @@
       "id": 14,
       "name": "中国神华",
       "div": 2.01,
-      "ma250": 42.27,
-      "price": 47.33,
+      "ma250": 42.74,
+      "price": 46.80,
       "boll": {
-        "up_price": 49.83,
-        "mid_price": 44.47,
-        "low_price": 39.11
+        "up_price": 50.15,
+        "mid_price": 44.64,
+        "low_price": 39.12
       },
-      "boll_month_mid": 39.99,
+      "boll_month_mid": 39.95,
       "grids": [
         {
           "price": 57.4286,
@@ -826,14 +826,14 @@
       "id": 15,
       "name": "科创50",
       "div": 0,
-      "ma250": 1528.98,
-      "price": 1580.06,
+      "ma250": 1542.04,
+      "price": 1657.48,
       "boll": {
-        "up_price": 2048.80,
-        "mid_price": 1735.64,
-        "low_price": 1422.49
+        "up_price": 2033.71,
+        "mid_price": 1745.56,
+        "low_price": 1457.40
       },
-      "boll_month_mid": 1387.37,
+      "boll_month_mid": 1391.38,
       "grids": [
         {
           "price": 1682.2,
@@ -861,13 +861,13 @@
       "id": 16,
       "name": "沪深300",
       "div": 0.123,
-      "ma250": 4.683,
-      "price": 4.637,
+      "ma250": 4.690,
+      "price": 4.608,
       "price_decimals": 3,
       "boll": {
-        "up_price": 5.012,
-        "mid_price": 4.790,
-        "low_price": 4.569
+        "up_price": 5.013,
+        "mid_price": 4.754,
+        "low_price": 4.496
       },
       "boll_month_mid": 4.417,
       "grids": [
@@ -904,24 +904,24 @@
           "yield": 3.74
         }
       ],
-      "hold_qty": 0,
-      "market_val": 0,
-      "hold_cost": 0,
+      "hold_qty": 500,
+      "market_val": 2304,
+      "hold_cost": 4，551,
       "summary": ""
     },
     {
       "id": 17,
       "name": "创业板",
       "div": 0,
-      "ma250": 3.411,
-      "price": 3.373,
+      "ma250": 3.434,
+      "price": 3.418,
       "price_decimals": 3,
       "boll": {
-        "up_price": 4.320,
-        "mid_price": 3.761,
-        "low_price": 3.202
+        "up_price": 4.334,
+        "mid_price": 3.710,
+        "low_price": 3.087
       },
-      "boll_month_mid": 3.002,
+      "boll_month_mid": 3.008,
       "grids": [
         {
           "price": 4.4,
@@ -952,24 +952,24 @@
           "yield": 6.0
         }
       ],
-      "hold_qty": 400,
-      "market_val": 1349.20,
-      "hold_cost": 3.269,
+      "hold_qty": 600,
+      "market_val": 2050.80,
+      "hold_cost": 3.243,
       "summary": ""
     },
 	{
       "id": 18,
       "name": "黄金",
       "div": 0,
-      "ma250": 9.278,
-      "price": 9.041,
+      "ma250": 9.335,
+      "price": 8.930,
       "price_decimals": 3,
       "boll": {
-        "up_price": 10.086,
-        "mid_price": 9.061,
-        "low_price": 8.036
+        "up_price": 9.740,
+        "mid_price": 8.936,
+        "low_price": 8.131
       },
-      "boll_month_mid": 8.589,
+      "boll_month_mid": 8.577,
       "grids": [
         {
           "price": 11.03,
@@ -1017,14 +1017,14 @@
       "id": 19,
       "name": "云天化",
       "div": 1.4,
-      "ma250": 31.24,
-      "price": 31.62,
+      "ma250": 31.21,
+      "price": 28.28,
       "boll": {
-        "up_price": 34.90,
-        "mid_price": 30.71,
-        "low_price": 26.53
+        "up_price": 32.62,
+        "mid_price": 29.66,
+        "low_price": 26.69
       },
-      "boll_month_mid": 28.17,
+      "boll_month_mid": 28.85,
       "grids": [
         {
           "price": 34.98,
@@ -1051,23 +1051,23 @@
           "yield": 5.94
         }
       ],
-      "hold_qty": 0,
-      "market_val": 0,
-      "hold_cost": 0,
+      "hold_qty": 100,
+      "market_val": 2828,
+      "hold_cost": 28.09,
       "summary": ""
     },
     {
       "id": 20,
       "name": "工商银行",
       "div": 0.3316,
-      "ma250": 7.40,
-      "price": 8.00,
+      "ma250": 7.45,
+      "price": 8.11,
       "boll": {
-        "up_price": 8.10,
-        "mid_price": 7.48,
-        "low_price": 6.86
+        "up_price": 8.34,
+        "mid_price": 7.59,
+        "low_price": 6.85
       },
-      "boll_month_mid": 7.23,
+      "boll_month_mid": 7.22,
       "grids": [
         {
           "price": 9.4743,
@@ -1115,14 +1115,14 @@
       "id": 21,
       "name": "交通银行",
       "div": 0.349,
-      "ma250": 6.80,
-      "price": 7.29,
+      "ma250": 6.82,
+      "price": 7.55,
       "boll": {
-        "up_price": 7.37,
-        "mid_price": 6.77,
-        "low_price": 6.17
+        "up_price": 7.68,
+        "mid_price": 6.90,
+        "low_price": 6.11
       },
-      "boll_month_mid": 6.92,
+      "boll_month_mid": 6.93,
       "grids": [
         {
           "price": 9.9714,
@@ -1174,14 +1174,14 @@
       "id": 22,
       "name": "中国移动",
       "div": 4.7037,
-      "ma250": 97.46,
-      "price": 97.11,
+      "ma250": 97.13,
+      "price": 96.01,
       "boll": {
-        "up_price": 101.37,
-        "mid_price": 94.50,
-        "low_price": 87.64
+        "up_price": 101.96,
+        "mid_price": 94.92,
+        "low_price": 87.87
       },
-      "boll_month_mid": 99.72,
+      "boll_month_mid": 99.50,
       "grids": [
         {
           "price": 134.3914,
@@ -1233,14 +1233,14 @@
       "id": 23,
       "name": "中国电信",
       "div": 0.251,
-      "ma250": 6.23,
-      "price": 6.28,
+      "ma250": 6.03,
+      "price": 6.16,
       "boll": {
-        "up_price": 6.67,
-        "mid_price": 6.02,
-        "low_price": 5.37
+        "up_price": 6.62,
+        "mid_price": 5.93,
+        "low_price": 5.25
       },
-      "boll_month_mid": 6.57,
+      "boll_month_mid": 6.40,
       "grids": [
         {
           "price": 7.1714,
@@ -1276,14 +1276,14 @@
       "id": 24,
       "name": "华润江中",
       "div": 1.38,
-      "ma250": 23.10,
-      "price": 23.12,
+      "ma250": 22.71,
+      "price": 22.31,
       "boll": {
-        "up_price": 26.55,
-        "mid_price": 24.00,
-        "low_price": 21.44
+        "up_price": 25.55,
+        "mid_price": 23.26,
+        "low_price": 20.98
       },
-      "boll_month_mid": 22.19,
+      "boll_month_mid": 21.66,
       "grids": [
         {
           "price": 21.10,
@@ -1303,14 +1303,14 @@
       "id": 25,
       "name": "云南白药",
       "div": 2.602,
-      "ma250": 53.21,
-      "price": 50.47,
+      "ma250": 52.98,
+      "price": 51.09,
       "boll": {
-        "up_price": 53.68,
-        "mid_price": 50.40,
-        "low_price": 47.13
+        "up_price": 52.71,
+        "mid_price": 50.11,
+        "low_price": 47.50
       },
-      "boll_month_mid": 53.04,
+      "boll_month_mid": 53.05,
       "grids": [
         {
           "price": 52.04,
