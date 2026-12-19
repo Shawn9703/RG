@@ -703,9 +703,9 @@
           "yield": 5.5
         }
       ],
-      "hold_qty": 0,
-      "market_val": 0,
-      "hold_cost": 0,
+      "hold_qty": 100,
+      "market_val": 2979,
+      "hold_cost": 29.63,
       "summary": ""
     },
     {
@@ -1251,9 +1251,9 @@
           "yield": 8.79
         }
       ],
-      "hold_qty": 0,
-      "market_val": 0,
-      "hold_cost": 0,
+      "hold_qty": 1300,
+      "market_val": 6032
+      "hold_cost": 5.254,
       "summary": ""
     }
   ]
