@@ -1,9 +1,49 @@
 {
   "total_asset": 92312,
+  "portfolio_rules": {
+    "min_cash_ratio": 0.15,
+    "min_single_stock_trade": 5000,
+    "max_single_stock_weight": 0.20,
+    "max_single_cyclical_sector_weight": 0.15,
+    "max_active_holdings": 6,
+    "cooldown_hours_new_stock": 24,
+    "categories": {
+      "core_dividend": {
+        "label": "核心红利底仓",
+        "target_weight": "55%-65%",
+        "grid_mode": "宽间距股息网格（买档跌6.5%-9%）",
+        "allow_left_buy": true
+      },
+      "tactical_dividend": {
+        "label": "红利波段/能源",
+        "target_weight": "10%-15%",
+        "grid_mode": "中宽幅股息波段（买档跌7%-10%）",
+        "allow_left_buy": true
+      },
+      "cyclical_event": {
+        "label": "强周期/事件驱动",
+        "target_weight": "≤15%",
+        "grid_mode": "均线/目标价/时间止损（禁静态股息补仓）",
+        "allow_left_buy": false
+      },
+      "broad_etf": {
+        "label": "宽基/商品ETF",
+        "target_weight": "15%-20%",
+        "grid_mode": "固定比例宽间距/倒T（零印花税免五）",
+        "allow_left_buy": true
+      }
+    }
+  },
   "stocks": [
     {
       "id": 0,
       "name": "中国平安",
+      "category": "core_dividend",
+      "industry": "保险",
+      "priority": "primary",
+      "trade_mode": "long_hold",
+      "max_weight": 0.20,
+      "allow_auto_buy": true,
       "div": 2.73,
       "ma250": 55.78,
       "price": 53.69,
@@ -14,55 +54,28 @@
       },
       "boll_month_mid": 54.82,
       "grids": [
-        {
-          "price": 78,
-          "yield": 3.5
-        },
-        {
-          "price": 72.8,
-          "yield": 3.75
-        },
-        {
-          "price": 68.25,
-          "yield": 4.0
-        },
-        {
-          "price": 52.5,
-          "yield": 5.2
-        },
-        {
-          "price": 50.5556,
-          "yield": 5.4
-        },
-        {
-          "price": 49.6364,
-          "yield": 5.5
-        },
-        {
-          "price": 48.75,
-          "yield": 5.6
-        },
-        {
-          "price": 47.8947,
-          "yield": 5.7
-        },
-        {
-          "price": 47.069,
-          "yield": 5.8
-        },
-        {
-          "price": 46.2712,
-          "yield": 5.9
-        }
+        { "price": 78.00, "yield": 3.50, "action": "sell", "label": "卖3/高估清波段" },
+        { "price": 72.80, "yield": 3.75, "action": "sell", "label": "卖2/70+核心止盈" },
+        { "price": 68.25, "yield": 4.00, "action": "sell", "label": "卖1/估值修复首档" },
+        { "price": 52.50, "yield": 5.20, "action": "watch_only", "label": "收息观察下沿" },
+        { "price": 48.75, "yield": 5.60, "action": "buy", "label": "买1/破下轨宽间距" },
+        { "price": 45.50, "yield": 6.00, "action": "buy", "label": "买2/深度价值档" },
+        { "price": 42.00, "yield": 6.50, "action": "buy", "label": "买3/极端黄金坑" }
       ],
       "hold_qty": 200,
       "market_val": 10738,
       "hold_cost": 52.006,
-      "summary": ""
+      "summary": "核心底仓：52.5-68.25为静默收息区不动；等68-73元卖100股，仅破下轨至48.75/45.5再按宽幅补仓。"
     },
     {
       "id": 1,
       "name": "中国核电",
+      "category": "core_dividend",
+      "industry": "电力-核电",
+      "priority": "primary",
+      "trade_mode": "long_hold",
+      "max_weight": 0.25,
+      "allow_auto_buy": true,
       "div": 0.18,
       "ma250": 8.95,
       "price": 9.62,
@@ -73,39 +86,26 @@
       },
       "boll_month_mid": 8.91,
       "grids": [
-        {
-          "price": 10.48,
-          "yield": 1.72
-        },
-        {
-          "price": 10,
-          "yield": 1.8
-        },
-        {
-          "price": 9.51,
-          "yield": 1.89
-        },
-        {
-          "price": 9.02,
-          "yield": 2.0
-        },
-        {
-          "price": 8.5,
-          "yield": 2.12
-        },
-        {
-          "price": 8.01,
-          "yield": 2.25
-        }
+        { "price": 11.25, "yield": 1.60, "action": "sell", "label": "卖2/前高区再卖500股" },
+        { "price": 10.50, "yield": 1.71, "action": "sell", "label": "卖1/趋势止盈500股" },
+        { "price": 8.50, "yield": 2.12, "action": "buy", "label": "买1/回踩下轨接500股" },
+        { "price": 7.90, "yield": 2.28, "action": "buy", "label": "买2/宽幅加仓档" },
+        { "price": 7.35, "yield": 2.45, "action": "buy", "label": "买3/极端低估档" }
       ],
       "hold_qty": 2100,
       "market_val": 20202,
       "hold_cost": 7.461,
-      "summary": ""
+      "summary": "压舱石主仓：单笔买卖≥500股压低佣金；10.50与11.25分批止盈，保底留1400股长拿，8.50以下才考虑回接。"
     },
     {
       "id": 2,
       "name": "云铝股份",
+      "category": "cyclical_event",
+      "industry": "有色-电解铝",
+      "priority": "reduce_only",
+      "trade_mode": "reduce_rebound",
+      "max_weight": 0.15,
+      "allow_auto_buy": false,
       "div": 1.266,
       "ma250": 27.06,
       "price": 20.22,
@@ -116,43 +116,24 @@
       },
       "boll_month_mid": 23.48,
       "grids": [
-        {
-          "price": 31.65,
-          "yield": 4.0
-        },
-        {
-          "price": 28.13,
-          "yield": 4.5
-        },
-        {
-          "price": 25.32,
-          "yield": 5
-        },
-        {
-          "price": 23.02,
-          "yield": 5.5
-        },
-        {
-          "price": 21.10,
-          "yield": 6.00
-        },
-        {
-          "price": 19.48,
-          "yield": 6.50
-        },
-		  {
-          "price": 18.09,
-          "yield": 7.00
-        }
+        { "price": 27.06, "yield": 4.68, "action": "sell", "label": "年线强压/大幅止盈" },
+        { "price": 23.50, "yield": 5.39, "action": "reduce", "label": "核心减压位/月中轨减半" },
+        { "price": 19.50, "yield": 6.49, "action": "watch_only", "label": "下轨支撑观察（严禁补仓）" }
       ],
       "hold_qty": 1000,
       "market_val": 20220,
       "hold_cost": 23.613,
-      "summary": ""
+      "summary": "强周期只减不增：静态股息会随铝价波动，严禁左侧补仓！反弹至23.0-24.1（月/日中轨）果断减400-500股回笼现金。"
     },
     {
       "id": 3,
       "name": "国电电力",
+      "category": "tactical_dividend",
+      "industry": "电力-综合",
+      "priority": "primary",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.15,
+      "allow_auto_buy": true,
       "div": 0.241,
       "ma250": 5.01,
       "price": 5.34,
@@ -163,55 +144,26 @@
       },
       "boll_month_mid": 4.88,
       "grids": [
-        {
-          "price": 6.8857,
-          "yield": 3.5
-        },
-        {
-          "price": 6.4267,
-          "yield": 3.75
-        },
-        {
-          "price": 6.025,
-          "yield": 4.0
-        },
-        {
-          "price": 5.6706,
-          "yield": 4.25
-        },
-        {
-          "price": 5.3556,
-          "yield": 4.5
-        },
-        {
-          "price": 4.7255,
-          "yield": 5.1
-        },
-        {
-          "price": 4.6346,
-          "yield": 5.2
-        },
-        {
-          "price": 4.5472,
-          "yield": 5.3
-        },
-        {
-          "price": 4.463,
-          "yield": 5.4
-        },
-        {
-          "price": 4.3818,
-          "yield": 5.5
-        }
+        { "price": 6.03, "yield": 4.00, "action": "sell", "label": "卖2/低股息清波段" },
+        { "price": 5.67, "yield": 4.25, "action": "sell", "label": "卖1/上轨首档止盈" },
+        { "price": 4.82, "yield": 5.00, "action": "buy", "label": "买1/破下轨与月中轨" },
+        { "price": 4.46, "yield": 5.40, "action": "buy", "label": "买2/跌7.5%宽幅档" },
+        { "price": 4.16, "yield": 5.80, "action": "buy", "label": "买3/高息黄金坑" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "电力波段主选（优于华能）：若重新开仓须单笔≥5000元，禁止100股碎卖；4.82以下建仓，5.67以上分2笔退出。"
     },
     {
       "id": 4,
       "name": "海尔智家",
+      "category": "core_dividend",
+      "industry": "消费-白色家电",
+      "priority": "primary",
+      "trade_mode": "long_hold",
+      "max_weight": 0.20,
+      "allow_auto_buy": true,
       "div": 1.16071,
       "ma250": 21.88,
       "price": 23.40,
@@ -222,55 +174,26 @@
       },
       "boll_month_mid": 22.80,
       "grids": [
-        {
-          "price": 33.1631,
-          "yield": 3.5
-        },
-        {
-          "price": 30.9523,
-          "yield": 3.75
-        },
-        {
-          "price": 29.0177,
-          "yield": 4.0
-        },
-        {
-          "price": 27.3108,
-          "yield": 4.25
-        },
-        {
-          "price": 25.7936,
-          "yield": 4.5
-        },
-        {
-          "price": 21.4946,
-          "yield": 5.4
-        },
-        {
-          "price": 20.727,
-          "yield": 5.6
-        },
-        {
-          "price": 20.3633,
-          "yield": 5.7
-        },
-        {
-          "price": 20.0122,
-          "yield": 5.8
-        },
-        {
-          "price": 19.6731,
-          "yield": 5.9
-        }
+        { "price": 33.16, "yield": 3.50, "action": "sell", "label": "卖2/极端泡沫减仓" },
+        { "price": 29.02, "yield": 4.00, "action": "sell", "label": "卖1/高估减半（此前不动）" },
+        { "price": 20.01, "yield": 5.80, "action": "buy", "label": "买1/高息加仓200股" },
+        { "price": 18.72, "yield": 6.20, "action": "buy", "label": "买2/破下轨宽幅档" },
+        { "price": 17.59, "yield": 6.60, "action": "buy", "label": "买3/极端高息档" }
       ],
       "hold_qty": 400,
       "market_val": 9360,
       "hold_cost": 20.178,
-      "summary": ""
+      "summary": "核心收息底仓：彻底退出短线网格，20-29元区间只拿分红不做小波段，避免再次提前卖飞。"
     },
     {
       "id": 5,
       "name": "双汇发展",
+      "category": "core_dividend",
+      "industry": "消费-食品",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 1.45,
       "ma250": 25.31,
       "price": 26.83,
@@ -281,55 +204,26 @@
       },
       "boll_month_mid": 24.90,
       "grids": [
-        {
-          "price": 41.4286,
-          "yield": 3.5
-        },
-        {
-          "price": 38.6667,
-          "yield": 3.75
-        },
-        {
-          "price": 36.25,
-          "yield": 4.0
-        },
-        {
-          "price": 34.1176,
-          "yield": 4.25
-        },
-        {
-          "price": 32.2222,
-          "yield": 4.5
-        },
-        {
-          "price": 25.5732,
-          "yield": 5.67
-        },
-        {
-          "price": 24.1667,
-          "yield": 6.0
-        },
-        {
-          "price": 23.3871,
-          "yield": 6.2
-        },
-        {
-          "price": 22.6562,
-          "yield": 6.4
-        },
-        {
-          "price": 21.9365,
-          "yield": 6.61
-        }
+        { "price": 36.25, "yield": 4.00, "action": "sell", "label": "卖2/高估清仓" },
+        { "price": 32.22, "yield": 4.50, "action": "sell", "label": "卖1/波段止盈" },
+        { "price": 24.17, "yield": 6.00, "action": "buy", "label": "买1/中轨下方建仓" },
+        { "price": 22.31, "yield": 6.50, "action": "buy", "label": "买2/贴近下轨跌7.7%" },
+        { "price": 20.71, "yield": 7.00, "action": "buy", "label": "买3/高息重仓区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "消费备选池（当前不与海尔重叠开仓）：严禁日内微利做T，仅大跌至6.0%-6.5%股息区且现金充足时考虑。"
     },
     {
       "id": 6,
       "name": "伊利股份",
+      "category": "core_dividend",
+      "industry": "消费-乳业",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 1.32,
       "ma250": 26.68,
       "price": 33.90,
@@ -340,59 +234,26 @@
       },
       "boll_month_mid": 26.85,
       "grids": [
-        {
-          "price": 37.71,
-          "yield": 3.5
-        },
-        {
-          "price": 35.2,
-          "yield": 3.75
-        },
-        {
-          "price": 33.0,
-          "yield": 4.0
-        },
-        {
-          "price": 31.06,
-          "yield": 4.25
-        },
-        {
-          "price": 29.33,
-          "yield": 4.5
-        },
-		 {
-          "price": 26.40,
-          "yield": 5.0
-        },
-        {
-          "price": 24,
-          "yield": 5.5
-        },
-        {
-          "price": 22.0,
-          "yield": 6.0
-        },
-        {
-          "price": 20.31,
-          "yield": 6.5
-        },
-        {
-          "price": 18.86,
-          "yield": 7.0
-        },
-		  {
-          "price": 17.60,
-          "yield": 7.5
-        }
+        { "price": 37.71, "yield": 3.50, "action": "sell", "label": "卖2/情绪溢价区" },
+        { "price": 33.00, "yield": 4.00, "action": "sell", "label": "卖1/高估止盈区" },
+        { "price": 26.40, "yield": 5.00, "action": "buy", "label": "买1/回踩年线建仓" },
+        { "price": 24.00, "yield": 5.50, "action": "buy", "label": "买2/跌9.1%宽幅档" },
+        { "price": 22.00, "yield": 6.00, "action": "buy", "label": "买3/下轨高息区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "消费备选池：现价偏高远离年线，绝不追涨；只等回调至5.0%股息（年线26.4附近）再评估。"
     },
     {
       "id": 7,
       "name": "招商银行",
+      "category": "core_dividend",
+      "industry": "银行",
+      "priority": "primary",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.20,
+      "allow_auto_buy": true,
       "div": 2.046,
       "ma250": 39.31,
       "price": 42.78,
@@ -403,35 +264,26 @@
       },
       "boll_month_mid": 39.74,
       "grids": [
-        {
-          "price": 51.15,
-          "yield": 4.0
-        },
-        {
-          "price": 45.47,
-          "yield": 4.5
-        },
-        {
-          "price": 40.92,
-          "yield": 5.0
-        },
-        {
-          "price": 37.20,
-          "yield": 5.5
-        },
-        {
-          "price": 34.10,
-          "yield": 6.0
-        }
+        { "price": 51.15, "yield": 4.00, "action": "sell", "label": "卖2/牛市高估区" },
+        { "price": 45.47, "yield": 4.50, "action": "sell", "label": "卖1/上轨止盈区" },
+        { "price": 37.20, "yield": 5.50, "action": "buy", "label": "买1/破下轨击球区" },
+        { "price": 34.10, "yield": 6.00, "action": "buy", "label": "买2/跌8.3%重仓区" },
+        { "price": 31.48, "yield": 6.50, "action": "buy", "label": "买3/极端黄金坑" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "银行唯一主选（替代工行/交行）：回接须等5.5%股息（37.2以下），且买入后尽量持股满1年规避高额红利税。"
     },
     {
       "id": 8,
       "name": "华能国际",
+      "category": "tactical_dividend",
+      "industry": "电力-火电",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0.37,
       "ma250": 7.15,
       "price": 7.51,
@@ -442,56 +294,27 @@
       },
       "boll_month_mid": 7.08,
       "grids": [
-        {
-          "price": 10.5714,
-          "yield": 3.5
-        },
-        {
-          "price": 9.8667,
-          "yield": 3.75
-        },
-        {
-          "price": 9.25,
-          "yield": 4.0
-        },
-        {
-          "price": 8.7059,
-          "yield": 4.25
-        },
-        {
-          "price": 8.2223,
-          "yield": 4.5
-        },
-        {
-          "price": 7.0476,
-          "yield": 5.25
-        },
-        {
-          "price": 6.7273,
-          "yield": 5.5
-        },
-        {
-          "price": 6.4912,
-          "yield": 5.7
-        },
-        {
-          "price": 6.2712,
-          "yield": 5.9
-        },
-        {
-          "price": 6.0656,
-          "yield": 6.1
-        }
+        { "price": 9.25, "yield": 4.00, "action": "sell", "label": "卖2/景气高点清仓" },
+        { "price": 8.22, "yield": 4.50, "action": "sell", "label": "卖1/突破上轨止盈" },
+        { "price": 6.73, "yield": 5.50, "action": "buy", "label": "买1/煤价回落建仓" },
+        { "price": 6.17, "yield": 6.00, "action": "buy", "label": "买2/破下轨宽幅档" },
+        { "price": 5.69, "yield": 6.50, "action": "buy", "label": "买3/深跌高息档" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "火电备选（受煤价周期影响大，优先看国电/核电）：若操作须重仓≥5000元，按5.5%-6.0%宽档进出，不拆100股。"
     },
     {
       "id": 9,
       "name": "长江电力",
-      "div": 1,
+      "category": "core_dividend",
+      "industry": "电力-水电",
+      "priority": "primary",
+      "trade_mode": "long_hold",
+      "max_weight": 0.20,
+      "allow_auto_buy": true,
+      "div": 1.00,
       "ma250": 27.50,
       "price": 30.44,
       "boll": {
@@ -501,35 +324,26 @@
       },
       "boll_month_mid": 27.51,
       "grids": [
-        {
-          "price": 28.30,
-          "yield": 3.53
-        },
-        {
-          "price": 27,
-          "yield": 3.7
-        },
-        {
-          "price": 25.6,
-          "yield": 3.91
-        },
-        {
-          "price": 25,
-          "yield": 4.0
-        },
-        {
-          "price": 24.33,
-          "yield": 4.11
-        }
+        { "price": 33.33, "yield": 3.00, "action": "sell", "label": "卖2/类债极低息区" },
+        { "price": 31.25, "yield": 3.20, "action": "sell", "label": "卖1/贴近上轨止盈" },
+        { "price": 27.03, "yield": 3.70, "action": "buy", "label": "买1/下轨与年线共振" },
+        { "price": 25.00, "yield": 4.00, "action": "buy", "label": "买2/跌7.5%稀缺买点" },
+        { "price": 23.26, "yield": 4.30, "action": "buy", "label": "买3/极端黄金坑" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "顶级类债核心备选：现价无性价比，耐心等回踩27元（下轨/年线共振）且现金充足时再配置。"
     },
     {
       "id": 10,
       "name": "中远海控",
+      "category": "cyclical_event",
+      "industry": "交运-航运",
+      "priority": "backup",
+      "trade_mode": "event_target",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0.77,
       "ma250": 14.94,
       "price": 17.74,
@@ -540,59 +354,25 @@
       },
       "boll_month_mid": 14.63,
       "grids": [
-        {
-          "price": 22,
-          "yield": 3.5
-        },
-        {
-          "price": 20.5333,
-          "yield": 3.75
-        },
-        {
-          "price": 19.25,
-          "yield": 4.0
-        },
-        {
-          "price": 18.1176,
-          "yield": 4.25
-        },
-        {
-          "price": 17.1111,
-          "yield": 4.5
-        },
-		{
-          "price": 16.60,
-          "yield": 4.64
-        },
-	    {
-          "price": 15.30,
-          "yield": 5.03
-        },
-        {
-          "price": 14.52,
-          "yield": 5.3
-        },
-        {
-          "price": 14.20,
-          "yield": 5.42
-        },
-        {
-          "price": 14,
-          "yield": 5.5
-        },
-        {
-          "price": 13.31,
-          "yield": 5.79
-        }
+        { "price": 20.53, "yield": 3.75, "action": "sell", "label": "运价高景气清仓位" },
+        { "price": 18.12, "yield": 4.25, "action": "sell", "label": "近上轨减仓位" },
+        { "price": 14.52, "yield": 5.30, "action": "watch_only", "label": "下轨/月中轨观察（看运价）" },
+        { "price": 13.00, "yield": 5.92, "action": "watch_only", "label": "周期冰点观察位" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "强周期航运备选：严禁按历史高股息接飞刀，严禁除权前短线抢权吃20%红利税。"
     },
     {
       "id": 11,
       "name": "中国石油",
+      "category": "tactical_dividend",
+      "industry": "能源-油气",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0.51,
       "ma250": 10.88,
       "price": 12.33,
@@ -603,55 +383,26 @@
       },
       "boll_month_mid": 10.07,
       "grids": [
-        {
-          "price": 14.57,
-          "yield": 3.5
-        },
-        {
-          "price": 13.60,
-          "yield": 3.75
-        },
-        {
-          "price": 12.75,
-          "yield": 4.0
-        },
-        {
-          "price": 12.00,
-          "yield": 4.25
-        },
-        {
-          "price": 11.33,
-          "yield": 4.5
-        },
-        {
-          "price": 10.20,
-          "yield": 5.0
-        },
-        {
-          "price": 9.81,
-          "yield": 5.2
-        },
-        {
-          "price": 9.44,
-          "yield": 5.4
-        },
-        {
-          "price": 9.11,
-          "yield": 5.6
-        },
-        {
-          "price": 8.50,
-          "yield": 6.0
-        }
+        { "price": 14.57, "yield": 3.50, "action": "sell", "label": "卖2/高油价止盈" },
+        { "price": 12.75, "yield": 4.00, "action": "sell", "label": "卖1/低息减仓" },
+        { "price": 10.20, "yield": 5.00, "action": "buy", "label": "买1/月中轨建仓" },
+        { "price": 9.27, "yield": 5.50, "action": "buy", "label": "买2/破下轨宽幅档" },
+        { "price": 8.50, "yield": 6.00, "action": "buy", "label": "买3/深度价值档" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "油气备选（已持海油，不双持）：仅当未来清仓海油后、且跌回10.2以下时作为替代选项。"
     },
     {
       "id": 12,
       "name": "中国海油",
+      "category": "tactical_dividend",
+      "industry": "能源-油气",
+      "priority": "primary",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.12,
+      "allow_auto_buy": true,
       "div": 1.45,
       "ma250": 32.56,
       "price": 29.79,
@@ -662,55 +413,26 @@
       },
       "boll_month_mid": 29.99,
       "grids": [
-        {
-          "price": 41.4286,
-          "yield": 3.5
-        },
-        {
-          "price": 38.6667,
-          "yield": 3.75
-        },
-        {
-          "price": 36.25,
-          "yield": 4.0
-        },
-        {
-          "price": 34.1176,
-          "yield": 4.25
-        },
-        {
-          "price": 30.8511,
-          "yield": 4.7
-        },
-        {
-          "price": 29.5918,
-          "yield": 4.9
-        },
-        {
-          "price": 28.4314,
-          "yield": 5.1
-        },
-        {
-          "price": 27.3585,
-          "yield": 5.3
-        },
-        {
-          "price": 26.8519,
-          "yield": 5.4
-        },
-        {
-          "price": 26.3636,
-          "yield": 5.5
-        }
+        { "price": 38.67, "yield": 3.75, "action": "sell", "label": "卖2/高油价兑现" },
+        { "price": 34.12, "yield": 4.25, "action": "sell", "label": "卖1/波段清仓位(+15%)" },
+        { "price": 28.43, "yield": 5.10, "action": "buy", "label": "买1/下轨补100股凑长仓" },
+        { "price": 26.36, "yield": 5.50, "action": "buy", "label": "买2/跌7.3%宽幅档" },
+        { "price": 24.17, "yield": 6.00, "action": "buy", "label": "买3/低油价黄金坑" }
       ],
       "hold_qty": 100,
       "market_val": 2979,
       "hold_cost": 29.63,
-      "summary": ""
+      "summary": "油气唯一主选：不做3%-5%微利！二选一：要么等33.5-34.5一次性波段清仓，要么跌至28.4下轨补100股转长持收息。"
     },
     {
       "id": 13,
       "name": "中国神华",
+      "category": "tactical_dividend",
+      "industry": "能源-煤炭",
+      "priority": "primary",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.15,
+      "allow_auto_buy": true,
       "div": 2.01,
       "ma250": 44.36,
       "price": 50.99,
@@ -721,55 +443,26 @@
       },
       "boll_month_mid": 39.95,
       "grids": [
-        {
-          "price": 57.4286,
-          "yield": 3.5
-        },
-        {
-          "price": 53.6,
-          "yield": 3.75
-        },
-        {
-          "price": 50.25,
-          "yield": 4.0
-        },
-        {
-          "price": 47.2941,
-          "yield": 4.25
-        },
-        {
-          "price": 44.6667,
-          "yield": 4.5
-        },
-        {
-          "price": 42.766,
-          "yield": 4.7
-        },
-        {
-          "price": 41.0204,
-          "yield": 4.9
-        },
-        {
-          "price": 39.4118,
-          "yield": 5.1
-        },
-        {
-          "price": 37.9245,
-          "yield": 5.3
-        },
-        {
-          "price": 36.5455,
-          "yield": 5.5
-        }
+        { "price": 57.43, "yield": 3.50, "action": "sell", "label": "卖2/极端高估" },
+        { "price": 53.60, "yield": 3.75, "action": "sell", "label": "卖1/上轨压力位" },
+        { "price": 44.67, "yield": 4.50, "action": "buy", "label": "买1/年线附近试建" },
+        { "price": 40.20, "yield": 5.00, "action": "buy", "label": "买2/月中轨跌10%" },
+        { "price": 36.55, "yield": 5.50, "action": "buy", "label": "买3/高息重仓区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "煤炭高息主选：现价51元贴近上轨不追，等跌破年线（44.7元/4.5%股息以下）再纳入配置。"
     },
     {
       "id": 14,
       "name": "科创50",
+      "category": "broad_etf",
+      "industry": "宽基指数-科技",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0,
       "ma250": 1531.04,
       "price": 1343.90,
@@ -780,31 +473,26 @@
       },
       "boll_month_mid": 1425.64,
       "grids": [
-        {
-          "price": 1682.2,
-          "yield": 6.0
-        },
-        {
-          "price": 1579,
-          "yield": 6.0
-        },
-        {
-          "price": 1393.74,
-          "yield": 6.0
-        },
-        {
-          "price": 1356.15,
-          "yield": 6.0
-        }
+        { "price": 1680.00, "yield": 0, "action": "sell", "label": "卖2/高波止盈(+10%)" },
+        { "price": 1530.00, "yield": 0, "action": "sell", "label": "卖1/年线压力位" },
+        { "price": 1220.00, "yield": 0, "action": "buy", "label": "买1/回调约9%" },
+        { "price": 1100.00, "yield": 0, "action": "buy", "label": "买2/下轨共振(-10%)" },
+        { "price": 990.00, "yield": 0, "action": "buy", "label": "买3/极端恐慌(-10%)" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "成长宽基备选（与创业板高度相关）：已重仓创业板ETF，期间不开科创50避免双倍成长波动。"
     },
     {
       "id": 15,
       "name": "沪深300",
+      "category": "broad_etf",
+      "industry": "宽基指数-大盘",
+      "priority": "primary",
+      "trade_mode": "hold_static",
+      "max_weight": 0.15,
+      "allow_auto_buy": true,
       "div": 0.123,
       "ma250": 4.597,
       "price": 4.078,
@@ -816,47 +504,26 @@
       },
       "boll_month_mid": 4.464,
       "grids": [
-        {
-          "price": 4.573,
-          "yield": 2.69
-        },
-        {
-          "price": 4.39,
-          "yield": 2.8
-        },
-        {
-          "price": 4.207,
-          "yield": 2.92
-        },
-        {
-          "price": 4.024,
-          "yield": 3.06
-        },
-        {
-          "price": 3.841,
-          "yield": 3.2
-        },
-        {
-          "price": 3.658,
-          "yield": 3.36
-        },
-        {
-          "price": 3.476,
-          "yield": 3.54
-        },
-        {
-          "price": 3.293,
-          "yield": 3.74
-        }
+        { "price": 4.880, "yield": 2.52, "action": "sell", "label": "卖2/上轨兑现" },
+        { "price": 4.580, "yield": 2.69, "action": "sell", "label": "卖1/站上年线止盈" },
+        { "price": 3.820, "yield": 3.22, "action": "buy", "label": "买1/下轨加仓档" },
+        { "price": 3.550, "yield": 3.46, "action": "buy", "label": "买2/跌7.1%宽幅档" },
+        { "price": 3.300, "yield": 3.73, "action": "buy", "label": "买3/熊市黄金坑" }
       ],
       "hold_qty": 1000,
       "market_val": 4078,
       "hold_cost": 4.477,
-      "summary": ""
+      "summary": "大盘底仓躺平不动：仓位轻亏损可控，不做短线；仅当跌破3.82下轨且现金池恢复≥15%后补1000份。"
     },
     {
       "id": 16,
       "name": "创业板",
+      "category": "broad_etf",
+      "industry": "宽基指数-成长",
+      "priority": "primary",
+      "trade_mode": "reverse_t_only",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0,
       "ma250": 3.320,
       "price": 2.352,
@@ -868,47 +535,27 @@
       },
       "boll_month_mid": 3.056,
       "grids": [
-        {
-          "price": 4.4,
-          "yield": 6.0
-        },
-        {
-          "price": 4.02,
-          "yield": 6.0
-        },
-        {
-          "price": 3.61,
-          "yield": 6.0
-        },
-        {
-          "price": 3.3,
-          "yield": 6.0
-        },
-        {
-          "price": 3.01,
-          "yield": 6.0
-        },
-        {
-          "price": 2.7,
-          "yield": 6.0
-        },
-        {
-          "price": 2.41,
-          "yield": 6.0
-        },
-		   {
-          "price": 2.293,
-          "yield": 6.0
-        }
+        { "price": 3.320, "yield": 0, "action": "sell", "label": "卖3/年线大波段止盈" },
+        { "price": 2.920, "yield": 0, "action": "sell", "label": "卖2/中轨解套降仓" },
+        { "price": 2.650, "yield": 0, "action": "sell", "label": "卖1/波段高抛" },
+        { "price": 2.380, "yield": 0, "action": "reduce", "label": "倒T高抛位（先卖1000份）" },
+        { "price": 2.180, "yield": 0, "action": "buy", "label": "倒T接回位（仅卖后回接）" },
+        { "price": 1.980, "yield": 0, "action": "watch_only", "label": "贴近下轨极端观察位" }
       ],
       "hold_qty": 2700,
       "market_val": 6350.40,
       "hold_cost": 3.032,
-      "summary": ""
+      "summary": "已触及3700份上限，锁死净买入！只用1000份做宽幅倒T（2.35-2.40先卖、2.18以下接回），步长拉大至7%-9%。"
     },
-	{
+    {
       "id": 17,
       "name": "黄金",
+      "category": "broad_etf",
+      "industry": "大宗商品-贵金属",
+      "priority": "primary",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": true,
       "div": 0,
       "ma250": 9.169,
       "price": 7.523,
@@ -920,52 +567,28 @@
       },
       "boll_month_mid": 8.670,
       "grids": [
-        {
-          "price": 11.03,
-          "yield": 6.0
-        },
-        {
-          "price": 10.50,
-          "yield": 6.0
-        },
-        {
-          "price": 10.00,
-          "yield": 6.0
-        },
-        {
-          "price": 9.51,
-          "yield": 6.0
-        },
-        {
-          "price": 8.99,
-          "yield": 6.0
-        },
-        {
-          "price": 8.53,
-          "yield": 6.0
-        },
-		{
-          "price": 8.02,
-          "yield": 6.0
-        },
-		{
-          "price": 7.51,
-          "yield": 6.0
-        },
-		{
-          "price": 7.03,
-          "yield": 6.0
-        }
+        { "price": 9.800, "yield": 0, "action": "sell", "label": "卖3/上轨清波段" },
+        { "price": 9.150, "yield": 0, "action": "sell", "label": "卖2/年线止盈" },
+        { "price": 8.400, "yield": 0, "action": "sell", "label": "卖1/中轨兑现" },
+        { "price": 7.000, "yield": 0, "action": "buy", "label": "买1/下轨建仓" },
+        { "price": 6.450, "yield": 0, "action": "buy", "label": "买2/跌7.9%加仓" },
+        { "price": 5.950, "yield": 0, "action": "buy", "label": "买3/跌7.8%重仓" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "避险对冲卫星仓：按7%-8%等比网格运作；需先等现金池恢复至15%以上、且价格回踩7.00下轨再考虑建仓。"
     },
     {
       "id": 18,
       "name": "云天化",
-      "div": 1.4,
+      "category": "cyclical_event",
+      "industry": "化工-磷肥农资",
+      "priority": "primary",
+      "trade_mode": "event_target",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
+      "div": 1.40,
       "ma250": 30.80,
       "price": 27.12,
       "boll": {
@@ -975,39 +598,24 @@
       },
       "boll_month_mid": 28.84,
       "grids": [
-        {
-          "price": 34.98,
-          "yield": 4.0
-        },
-        {
-          "price": 31.06,
-          "yield": 4.51
-        },
-        {
-          "price": 28.09,
-          "yield": 4.98
-        },
-        {
-          "price": 26.4151,
-          "yield": 5.3
-        },
-        {
-          "price": 25.4545,
-          "yield": 5.5
-        },
-        {
-          "price": 23.57,
-          "yield": 5.94
-        }
+        { "price": 35.00, "yield": 4.00, "action": "sell", "label": "超预期情绪极值" },
+        { "price": 30.77, "yield": 4.55, "action": "sell", "label": "核心清仓位（30.5-30.9共振年线）" },
+        { "price": 23.57, "yield": 5.94, "action": "watch_only", "label": "下轨支撑参考（不加仓）" }
       ],
       "hold_qty": 300,
       "market_val": 8136,
       "hold_cost": 26.63,
-      "summary": ""
+      "summary": "春耕+厄尔尼诺事件仓：30.5-30.9元前置挂单一次性清仓300股；硬性时间止损——2027年5月底未兑现直接离场。"
     },
     {
       "id": 19,
       "name": "工商银行",
+      "category": "core_dividend",
+      "industry": "银行",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.15,
+      "allow_auto_buy": false,
       "div": 0.32,
       "ma250": 7.60,
       "price": 8.73,
@@ -1018,43 +626,26 @@
       },
       "boll_month_mid": 7.46,
       "grids": [
-        {
-          "price": 9.14,
-          "yield": 3.5
-        },
-        {
-          "price": 8.53,
-          "yield": 3.75
-        },
-        {
-          "price": 8.0,
-          "yield": 4.0
-        },
-        {
-          "price": 7.53,
-          "yield": 4.25
-        },
-        {
-          "price": 7.11,
-          "yield": 4.5
-        },
-        {
-          "price": 6.74,
-          "yield": 4.75
-        },
-        {
-          "price": 6.4,
-          "yield": 5.0
-        }
+        { "price": 9.14, "yield": 3.50, "action": "sell", "label": "卖2/低息止盈" },
+        { "price": 8.00, "yield": 4.00, "action": "sell", "label": "卖1/常规止盈" },
+        { "price": 7.11, "yield": 4.50, "action": "buy", "label": "买1/下轨建仓" },
+        { "price": 6.40, "yield": 5.00, "action": "buy", "label": "买2/跌10%宽幅档" },
+        { "price": 5.82, "yield": 5.50, "action": "buy", "label": "买3/深度价值区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "银行备选池（优先招行，不与招行同时开仓）：现价股息偏低，仅回踩4.5%-5.0%区再关注。"
     },
     {
       "id": 20,
       "name": "交通银行",
+      "category": "core_dividend",
+      "industry": "银行",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.15,
+      "allow_auto_buy": false,
       "div": 0.3364,
       "ma250": 7.01,
       "price": 8.61,
@@ -1065,55 +656,26 @@
       },
       "boll_month_mid": 7.04,
       "grids": [
-        {
-          "price": 9.61,
-          "yield": 3.5
-        },
-        {
-          "price": 8.97,
-          "yield": 3.75
-        },
-        {
-          "price": 8.41,
-          "yield": 4.0
-        },
-        {
-          "price": 7.92,
-          "yield": 4.25
-        },
-        {
-          "price": 7.48,
-          "yield": 4.5
-        },
-        {
-          "price": 6.73,
-          "yield": 5.0
-        },
-        {
-          "price": 6.60,
-          "yield": 5.1
-        },
-        {
-          "price": 6.47,
-          "yield": 5.2
-        },
-        {
-          "price": 6.35,
-          "yield": 5.3
-        },
-        {
-          "price": 6.12,
-          "yield": 5.5
-        }
+        { "price": 9.61, "yield": 3.50, "action": "sell", "label": "卖2/高估止盈" },
+        { "price": 8.41, "yield": 4.00, "action": "sell", "label": "卖1/常规止盈" },
+        { "price": 6.73, "yield": 5.00, "action": "buy", "label": "买1/跌破月中轨建仓" },
+        { "price": 6.12, "yield": 5.50, "action": "buy", "label": "买2/破下轨宽幅档" },
+        { "price": 5.61, "yield": 6.00, "action": "buy", "label": "买3/高息黄金坑" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "银行备选池（优先招行）：已合并密集碎档，杜绝隔日赚1分钱倒贴佣金的短打操作。"
     },
     {
       "id": 21,
       "name": "中国移动",
+      "category": "core_dividend",
+      "industry": "通信-运营商",
+      "priority": "primary",
+      "trade_mode": "long_hold",
+      "max_weight": 0.15,
+      "allow_auto_buy": true,
       "div": 4.7112,
       "ma250": 94.59,
       "price": 103.52,
@@ -1124,47 +686,26 @@
       },
       "boll_month_mid": 97.62,
       "grids": [
-        {
-          "price": 134.61,
-          "yield": 3.5
-        },
-        {
-          "price": 125.63,
-          "yield": 3.75
-        },
-        {
-          "price": 117.78,
-          "yield": 4.0
-        },
-        {
-          "price": 110.85,
-          "yield": 4.25
-        },
-        {
-          "price": 104.69,
-          "yield": 4.5
-        },
-        {
-          "price": 94.22,
-          "yield": 5.0
-        },
-        {
-          "price": 85.66,
-          "yield": 5.5
-        },
-        {
-          "price": 78.52,
-          "yield": 6.0
-        }
+        { "price": 125.63, "yield": 3.75, "action": "sell", "label": "卖2/高估减仓" },
+        { "price": 117.78, "yield": 4.00, "action": "sell", "label": "卖1/估值高位" },
+        { "price": 94.22, "yield": 5.00, "action": "buy", "label": "买1/回踩年线建仓" },
+        { "price": 85.66, "yield": 5.50, "action": "buy", "label": "买2/破下轨宽幅档" },
+        { "price": 78.52, "yield": 6.00, "action": "buy", "label": "买3/极端高息区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "运营商唯一主选（100股即1万元，天然免佣金磨损）：等回踩5.0%股息（94元/年线）再考虑配置。"
     },
     {
       "id": 22,
       "name": "中国电信",
+      "category": "core_dividend",
+      "industry": "通信-运营商",
+      "priority": "backup",
+      "trade_mode": "dividend_grid",
+      "max_weight": 0.10,
+      "allow_auto_buy": false,
       "div": 0.251,
       "ma250": 6.08,
       "price": 6.97,
@@ -1175,39 +716,26 @@
       },
       "boll_month_mid": 6.37,
       "grids": [
-        {
-          "price": 7.1714,
-          "yield": 3.5
-        },
-        {
-          "price": 6.6933,
-          "yield": 3.75
-        },
-        {
-          "price": 6.275,
-          "yield": 4.0
-        },
-        {
-          "price": 5.9059,
-          "yield": 4.25
-        },
-        {
-          "price": 5.5778,
-          "yield": 4.5
-        },
-        {
-          "price": 5.3404,
-          "yield": 4.7
-        }
+        { "price": 7.17, "yield": 3.50, "action": "sell", "label": "卖2/贴近上轨止盈" },
+        { "price": 6.28, "yield": 4.00, "action": "sell", "label": "卖1/常规止盈" },
+        { "price": 5.58, "yield": 4.50, "action": "buy", "label": "买1/破下轨建仓" },
+        { "price": 5.02, "yield": 5.00, "action": "buy", "label": "买2/跌10%宽幅档" },
+        { "price": 4.56, "yield": 5.50, "action": "buy", "label": "买3/深度价值区" }
       ],
       "hold_qty": 0,
       "market_val": 0,
       "hold_cost": 0,
-      "summary": ""
+      "summary": "运营商备选池（优先中国移动）：现价远离年线，仅跌破下轨5.58以下时作为小额替代观察。"
     },
     {
       "id": 23,
       "name": "中孚实业",
+      "category": "cyclical_event",
+      "industry": "有色-电解铝",
+      "priority": "exit_only",
+      "trade_mode": "reduce_rebound",
+      "max_weight": 0.00,
+      "allow_auto_buy": false,
       "div": 0.37,
       "ma250": 6.84,
       "price": 4.64,
@@ -1218,43 +746,14 @@
       },
       "boll_month_mid": 6.11,
       "grids": [
-        {
-          "price": 6.73,
-          "yield": 5.5
-        },
-        {
-          "price": 6.17,
-          "yield": 6.0
-        },
-        {
-          "price": 5.69,
-          "yield": 6.5
-        },
-        {
-          "price": 5.29,
-          "yield": 7.0
-        },
-		 {
-          "price": 4.93,
-          "yield": 7.5
-        },
-        {
-          "price": 4.64,
-          "yield": 7.97
-        },
-        {
-          "price": 4.42,
-          "yield": 8.37
-        },
-        {
-          "price": 4.21,
-          "yield": 8.79
-        }
+        { "price": 5.25, "yield": 7.05, "action": "sell", "label": "原成本区/无条件清仓" },
+        { "price": 4.95, "yield": 7.47, "action": "reduce", "label": "优先清仓位（4.90-5.05全清）" },
+        { "price": 4.25, "yield": 8.71, "action": "watch_only", "label": "下轨观察（严禁补仓）" }
       ],
       "hold_qty": 1300,
       "market_val": 6032,
       "hold_cost": 5.254,
-      "summary": ""
+      "summary": "同赛道重叠清仓标的：彻底忘掉5.714摊薄成本！反弹至4.90-5.05一次性清掉剩余800股，现金转入GC001不换股。"
     }
   ]
 }
