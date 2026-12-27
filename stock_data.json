@@ -1,5 +1,8 @@
 {
-  "total_asset": 91447,
+  "total_asset": 91031.2,
+  "cash_balance": 1000,
+  "updated_at": "2026-12-25 16:15:00",
+  "data_source": "manual_init",
   "portfolio_rules": {
     "min_cash_ratio": 0.15,
     "min_single_stock_trade": 5000,
@@ -38,6 +41,8 @@
     {
       "id": 0,
       "name": "中国平安",
+      "symbol": "sh601318",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "保险",
       "priority": "primary",
@@ -70,6 +75,8 @@
     {
       "id": 1,
       "name": "中国核电",
+      "symbol": "sh601985",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "电力-核电",
       "priority": "primary",
@@ -100,6 +107,8 @@
     {
       "id": 2,
       "name": "云铝股份",
+      "symbol": "sz000807",
+      "asset_type": "stock",
       "category": "cyclical_event",
       "industry": "有色-电解铝",
       "priority": "reduce_only",
@@ -128,6 +137,8 @@
     {
       "id": 3,
       "name": "国电电力",
+      "symbol": "sh600795",
+      "asset_type": "stock",
       "category": "tactical_dividend",
       "industry": "电力-综合",
       "priority": "primary",
@@ -158,6 +169,8 @@
     {
       "id": 4,
       "name": "海尔智家",
+      "symbol": "sh600690",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "消费-白色家电",
       "priority": "primary",
@@ -188,6 +201,8 @@
     {
       "id": 5,
       "name": "双汇发展",
+      "symbol": "sz000895",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "消费-食品",
       "priority": "backup",
@@ -218,6 +233,8 @@
     {
       "id": 6,
       "name": "伊利股份",
+      "symbol": "sh600887",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "消费-乳业",
       "priority": "backup",
@@ -248,6 +265,8 @@
     {
       "id": 7,
       "name": "招商银行",
+      "symbol": "sh600036",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "银行",
       "priority": "primary",
@@ -278,6 +297,8 @@
     {
       "id": 8,
       "name": "华能国际",
+      "symbol": "sh600011",
+      "asset_type": "stock",
       "category": "tactical_dividend",
       "industry": "电力-火电",
       "priority": "backup",
@@ -308,6 +329,8 @@
     {
       "id": 9,
       "name": "长江电力",
+      "symbol": "sh600900",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "电力-水电",
       "priority": "primary",
@@ -338,6 +361,8 @@
     {
       "id": 10,
       "name": "中远海控",
+      "symbol": "sh601919",
+      "asset_type": "stock",
       "category": "cyclical_event",
       "industry": "交运-航运",
       "priority": "backup",
@@ -367,6 +392,8 @@
     {
       "id": 11,
       "name": "中国石油",
+      "symbol": "sh601857",
+      "asset_type": "stock",
       "category": "tactical_dividend",
       "industry": "能源-油气",
       "priority": "backup",
@@ -397,6 +424,8 @@
     {
       "id": 12,
       "name": "中国海油",
+      "symbol": "sh600938",
+      "asset_type": "stock",
       "category": "tactical_dividend",
       "industry": "能源-油气",
       "priority": "primary",
@@ -427,6 +456,8 @@
     {
       "id": 13,
       "name": "中国神华",
+      "symbol": "sh601088",
+      "asset_type": "stock",
       "category": "tactical_dividend",
       "industry": "能源-煤炭",
       "priority": "primary",
@@ -457,6 +488,8 @@
     {
       "id": 14,
       "name": "科创50",
+      "symbol": "sh000688",
+      "asset_type": "index",
       "category": "broad_etf",
       "industry": "宽基指数-科技",
       "priority": "backup",
@@ -487,6 +520,8 @@
     {
       "id": 15,
       "name": "沪深300",
+      "symbol": "sh510300",
+      "asset_type": "etf",
       "category": "broad_etf",
       "industry": "宽基指数-大盘",
       "priority": "primary",
@@ -518,6 +553,8 @@
     {
       "id": 16,
       "name": "创业板",
+      "symbol": "sz159915",
+      "asset_type": "etf",
       "category": "broad_etf",
       "industry": "宽基指数-成长",
       "priority": "primary",
@@ -550,6 +587,8 @@
     {
       "id": 17,
       "name": "黄金",
+      "symbol": "sh518880",
+      "asset_type": "etf",
       "category": "broad_etf",
       "industry": "大宗商品-贵金属",
       "priority": "primary",
@@ -582,6 +621,8 @@
     {
       "id": 18,
       "name": "云天化",
+      "symbol": "sh600096",
+      "asset_type": "stock",
       "category": "cyclical_event",
       "industry": "化工-磷肥农资",
       "priority": "primary",
@@ -611,6 +652,8 @@
     {
       "id": 19,
       "name": "工商银行",
+      "symbol": "sh601398",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "银行",
       "priority": "backup",
@@ -641,6 +684,8 @@
     {
       "id": 20,
       "name": "交通银行",
+      "symbol": "sh601328",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "银行",
       "priority": "backup",
@@ -671,6 +716,8 @@
     {
       "id": 21,
       "name": "中国移动",
+      "symbol": "sh600941",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "通信-运营商",
       "priority": "primary",
@@ -701,6 +748,8 @@
     {
       "id": 22,
       "name": "中国电信",
+      "symbol": "sh601728",
+      "asset_type": "stock",
       "category": "core_dividend",
       "industry": "通信-运营商",
       "priority": "backup",
@@ -731,6 +780,8 @@
     {
       "id": 23,
       "name": "中孚实业",
+      "symbol": "sh600595",
+      "asset_type": "stock",
       "category": "cyclical_event",
       "industry": "有色-电解铝",
       "priority": "exit_only",

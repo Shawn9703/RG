@@ -14,7 +14,6 @@
             --text-secondary: #475569;
             --text-muted: #94a3b8;
 
-            /* A股语义色：涨/盈红，跌/买绿 */
             --up-red: #dc2626;
             --up-red-bg: #fef2f2;
             --up-red-border: #fecaca;
@@ -22,7 +21,6 @@
             --down-green-bg: #ecfdf5;
             --down-green-border: #a7f3d0;
 
-            /* 分类强调色 */
             --cat-core: #2563eb;
             --cat-tactical: #0d9488;
             --cat-cyclical: #d97706;
@@ -30,8 +28,6 @@
 
             --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.045);
             --radius-lg: 16px;
-            --radius-md: 10px;
-            --radius-sm: 8px;
         }
 
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -51,21 +47,17 @@
             font-variant-numeric: tabular-nums;
         }
 
-        /* 顶栏与账户看板 */
         .hero-header {
             background: radial-gradient(circle at 12% 0%, #1e293b 0%, #0f172a 70%);
             color: #f8fafc;
             padding: 18px 16px 20px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
-        .hero-inner {
-            max-width: 1120px;
-            margin: 0 auto;
-        }
+        .hero-inner { max-width: 1120px; margin: 0 auto; }
         .hero-top {
             display: flex;
             justify-content: space-between;
-            align-items: center;
+            align-items: flex-start;
             gap: 12px;
             margin-bottom: 16px;
         }
@@ -80,7 +72,26 @@
         .brand-sub {
             font-size: 11px;
             color: #94a3b8;
-            margin-top: 2px;
+            margin-top: 4px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+        .sync-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.08);
+            color: #cbd5e1;
+            font-size: 11px;
+        }
+        .sync-badge.stale {
+            background: rgba(245, 158, 11, 0.2);
+            color: #fcd34d;
+            border: 1px solid rgba(245, 158, 11, 0.35);
         }
         .rules-toggle-btn {
             background: rgba(255, 255, 255, 0.09);
@@ -110,26 +121,13 @@
             border-radius: 12px;
             padding: 10px 12px;
         }
-        .metric-label {
-            font-size: 11px;
-            color: #94a3b8;
-            margin-bottom: 4px;
-        }
-        .metric-value {
-            font-size: 17px;
-            font-weight: 700;
-            color: #f8fafc;
-        }
-        .metric-sub {
-            font-size: 11px;
-            margin-top: 2px;
-            color: #94a3b8;
-        }
+        .metric-label { font-size: 11px; color: #94a3b8; margin-bottom: 4px; }
+        .metric-value { font-size: 17px; font-weight: 700; color: #f8fafc; }
+        .metric-sub { font-size: 11px; margin-top: 2px; color: #94a3b8; }
         .text-warn { color: #fbbf24 !important; }
         .text-danger { color: #f87171 !important; }
         .text-safe { color: #34d399 !important; }
 
-        /* 顶部风控实时警告条 */
         .risk-alert-strip {
             margin-top: 12px;
             display: flex;
@@ -161,7 +159,6 @@
             border: 1px solid rgba(16, 185, 129, 0.32);
         }
 
-        /* 展开的风控宪法面板 */
         .rules-drawer {
             margin-top: 12px;
             background: rgba(15, 23, 42, 0.72);
@@ -178,7 +175,6 @@
         }
         .rule-item strong { color: #f8fafc; }
 
-        /* 状态横幅 */
         .status-banner {
             max-width: 1120px;
             margin: 12px auto 0;
@@ -193,7 +189,6 @@
         .status-banner.loading { background: #eff6ff; color: #1d4ed8; }
         .status-banner.error { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
 
-        /* 粘性工具栏与筛选区 */
         .control-bar-wrap {
             position: sticky;
             top: 0;
@@ -212,16 +207,8 @@
             flex-direction: column;
             gap: 10px;
         }
-        .toolbar-row {
-            display: flex;
-            gap: 8px;
-            align-items: center;
-        }
-        .search-wrap {
-            position: relative;
-            flex: 1;
-            min-width: 0;
-        }
+        .toolbar-row { display: flex; gap: 8px; align-items: center; }
+        .search-wrap { position: relative; flex: 1; min-width: 0; }
         .search-input {
             width: 100%;
             height: 38px;
@@ -276,7 +263,6 @@
         .tool-btn.success { background: #059669; color: #fff; border-color: #059669; }
         .tool-btn.icon-only { width: 38px; padding: 0; justify-content: center; }
 
-        /* 分类筛选 Pills */
         .filter-row {
             display: flex;
             align-items: center;
@@ -307,15 +293,8 @@
             align-items: center;
             gap: 4px;
         }
-        .pill-btn .pill-count {
-            font-size: 11px;
-            opacity: 0.72;
-        }
-        .pill-btn.active {
-            background: #0f172a;
-            color: #ffffff;
-            border-color: #0f172a;
-        }
+        .pill-btn .pill-count { font-size: 11px; opacity: 0.72; }
+        .pill-btn.active { background: #0f172a; color: #ffffff; border-color: #0f172a; }
         .toggle-opts {
             display: flex;
             align-items: center;
@@ -332,14 +311,8 @@
             user-select: none;
             white-space: nowrap;
         }
-        .checkbox-label input {
-            accent-color: #0f172a;
-            width: 14px;
-            height: 14px;
-            cursor: pointer;
-        }
+        .checkbox-label input { accent-color: #0f172a; width: 14px; height: 14px; cursor: pointer; }
 
-        /* 主容器与卡片网格 */
         .cards-container {
             max-width: 1120px;
             margin: 0 auto;
@@ -364,7 +337,6 @@
             padding: 16px 16px 15px;
             position: relative;
             overflow: hidden;
-            transition: box-shadow 0.2s;
         }
         .card::before {
             content: '';
@@ -388,7 +360,7 @@
         .stock-title-row {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             flex-wrap: wrap;
         }
         .stock-title {
@@ -396,6 +368,14 @@
             font-weight: 700;
             color: var(--text-primary);
             letter-spacing: -0.2px;
+        }
+        .symbol-code {
+            font-size: 11px;
+            color: #64748b;
+            background: #f1f5f9;
+            padding: 1px 6px;
+            border-radius: 5px;
+            letter-spacing: 0.3px;
         }
         .tag {
             display: inline-flex;
@@ -428,7 +408,6 @@
         }
         .meta-accent { color: var(--up-red); font-weight: 600; }
 
-        /* 锁仓 / 倒T 状态条 */
         .lock-strip {
             display: flex;
             align-items: center;
@@ -439,24 +418,10 @@
             font-weight: 600;
             margin-bottom: 12px;
         }
-        .lock-strip.no-buy {
-            background: #fef2f2;
-            color: #b91c1c;
-            border: 1px solid #fecaca;
-        }
-        .lock-strip.reverse-t {
-            background: #f5f3ff;
-            color: #5b21b6;
-            border: 1px solid #ddd6fe;
-        }
-        .lock-strip.backup-lock {
-            background: #f8fafc;
-            color: #64748b;
-            border: 1px dashed #cbd5e1;
-            font-weight: 500;
-        }
+        .lock-strip.no-buy { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+        .lock-strip.reverse-t { background: #f5f3ff; color: #5b21b6; border: 1px solid #ddd6fe; }
+        .lock-strip.backup-lock { background: #f8fafc; color: #64748b; border: 1px dashed #cbd5e1; font-weight: 500; }
 
-        /* 现价模拟与核心指标面板 */
         .price-dashboard {
             background: #f8fafc;
             border: 1px solid #e2e8f0;
@@ -468,16 +433,8 @@
             align-items: center;
             gap: 10px;
         }
-        .price-left {
-            display: flex;
-            flex-direction: column;
-            gap: 5px;
-        }
-        .price-control {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
+        .price-left { display: flex; flex-direction: column; gap: 5px; }
+        .price-control { display: flex; align-items: center; gap: 6px; }
         .price-btn {
             width: 32px;
             height: 32px;
@@ -535,7 +492,6 @@
         .yield-val.green { color: var(--down-green); }
         .yield-val.neutral { color: var(--text-primary); }
 
-        /* 可视化布林带轨道条 */
         .boll-visual {
             margin-bottom: 10px;
             padding: 8px 10px;
@@ -579,7 +535,6 @@
             transition: left 0.2s ease;
         }
 
-        /* BOLL + MA250 五联格 */
         .boll-container {
             display: grid;
             grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -599,30 +554,15 @@
         .boll-price { font-size: 12px; font-weight: 700; color: #1e293b; }
         .boll-yield { font-size: 10.5px; color: #2563eb; margin-top: 2px; }
 
-        /* 网格表格 */
         .grid-header-bar {
             display: flex;
             justify-content: space-between;
             align-items: center;
             margin-bottom: 8px;
         }
-        .grid-title {
-            font-size: 13px;
-            font-weight: 700;
-            color: #1e293b;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .grid-legend {
-            font-size: 10.5px;
-            color: var(--text-muted);
-        }
-        .grid-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 12.5px;
-        }
+        .grid-title { font-size: 13px; font-weight: 700; color: #1e293b; }
+        .grid-legend { font-size: 10.5px; color: var(--text-muted); }
+        .grid-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
         .grid-table th {
             background: #f8fafc;
             color: var(--text-muted);
@@ -642,13 +582,7 @@
         .grid-table td:first-child { text-align: left; padding-left: 8px; }
         .grid-table tr:last-child td { border-bottom: none; }
 
-        /* 动作徽章与触发行高亮 */
-        .action-cell {
-            display: flex;
-            align-items: center;
-            gap: 6px;
-            min-width: 0;
-        }
+        .action-cell { display: flex; align-items: center; gap: 6px; min-width: 0; }
         .action-pill {
             font-size: 10.5px;
             font-weight: 700;
@@ -669,14 +603,6 @@
             text-overflow: ellipsis;
             white-space: nowrap;
         }
-        .triggered-badge {
-            font-size: 10px;
-            font-weight: 700;
-            padding: 1px 5px;
-            border-radius: 4px;
-            margin-left: 4px;
-            vertical-align: middle;
-        }
 
         tr.row-triggered-sell { background: #fff1f2; }
         tr.row-triggered-sell td:first-child { box-shadow: inset 3px 0 0 #e11d48; }
@@ -692,13 +618,7 @@
         .price-col { font-weight: 600; color: #0f172a; }
         .yield-col { font-weight: 600; color: #b91c1c; }
 
-        /* 策略纪律与预警卡片 */
-        .notes-stack {
-            margin-top: 12px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-        }
+        .notes-stack { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
         .note-box {
             padding: 9px 11px;
             border-radius: 9px;
@@ -708,38 +628,12 @@
             align-items: flex-start;
             gap: 7px;
         }
-        .note-summary {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            color: #334155;
-        }
-        .note-strike {
-            background: #ecfdf5;
-            border: 1px solid #a7f3d0;
-            color: #065f46;
-        }
-        .note-warn {
-            background: #fffbeb;
-            border: 1px solid #fde68a;
-            color: #92400e;
-        }
-        .note-danger {
-            background: #fef2f2;
-            border: 1px solid #fecaca;
-            color: #991b1b;
-        }
+        .note-summary { background: #f8fafc; border: 1px solid #e2e8f0; color: #334155; }
+        .note-strike { background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+        .note-danger { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
 
-        /* 持仓底栏 + 仓位上限条 */
-        .holding-footer {
-            margin-top: 12px;
-            padding-top: 12px;
-            border-top: 1px dashed #e2e8f0;
-        }
-        .summary-bar {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 8px;
-        }
+        .holding-footer { margin-top: 12px; padding-top: 12px; border-top: 1px dashed #e2e8f0; }
+        .summary-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
         .summary-item { display: flex; flex-direction: column; gap: 2px; }
         .summary-label { font-size: 10.5px; color: var(--text-muted); }
         .summary-value { font-size: 13.5px; font-weight: 700; color: #1e293b; }
@@ -754,19 +648,8 @@
             font-size: 11px;
             color: var(--text-secondary);
         }
-        .weight-track {
-            flex: 1;
-            height: 5px;
-            background: #e2e8f0;
-            border-radius: 999px;
-            overflow: hidden;
-        }
-        .weight-fill {
-            height: 100%;
-            border-radius: 999px;
-            background: #2563eb;
-            transition: width 0.25s;
-        }
+        .weight-track { flex: 1; height: 5px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+        .weight-fill { height: 100%; border-radius: 999px; background: #2563eb; transition: width 0.25s; }
         .weight-fill.over { background: var(--up-red); }
 
         .empty-state {
@@ -791,13 +674,18 @@
 </head>
 <body>
     <div id="app">
-        <!-- 顶部深岩灰账户看板 -->
         <header class="hero-header">
             <div class="hero-inner">
                 <div class="hero-top">
                     <div>
                         <div class="brand-title">📊 股息网格交易系统</div>
-                        <div class="brand-sub">高股息 + 周/月布林带 + 风控纪律联动</div>
+                        <div class="brand-sub">
+                            <span>高股息 + 周/月布林带 + 自动周更</span>
+                            <span v-if="updatedAt" class="sync-badge mono" :class="{ stale: isDataStale }">
+                                {{ isDataStale ? '⚠️ 超过10天未更新：' : '🕒 更新：' }}{{ updatedAt }}
+                                <template v-if="dataSource"> · {{ dataSource }}</template>
+                            </span>
+                        </div>
                     </div>
                     <button class="rules-toggle-btn" @click="showRules = !showRules">
                         <span>🛡️ 风控宪法</span>
@@ -808,7 +696,7 @@
                 <div class="metrics-grid">
                     <div class="metric-box">
                         <div class="metric-label">证券总资产</div>
-                        <div class="metric-value mono">¥{{ formatNumber(totalAsset) }}</div>
+                        <div class="metric-value mono">¥{{ formatNumber(effectiveTotalAsset) }}</div>
                         <div class="metric-sub">持仓 {{ activeHoldingsCount }} / {{ rules.max_active_holdings }} 只</div>
                     </div>
                     <div class="metric-box">
@@ -838,7 +726,6 @@
                     </div>
                 </div>
 
-                <!-- 实时风控体检徽章 -->
                 <div class="risk-alert-strip" v-if="!loading && stocks.length > 0">
                     <span v-if="cashRatio < rules.min_cash_ratio" class="risk-chip danger">
                         🚨 现金低于 {{ (rules.min_cash_ratio * 100).toFixed(0) }}% 安全垫，优先减压回血、严禁新开仓
@@ -854,7 +741,6 @@
                     </span>
                 </div>
 
-                <!-- 可折叠风控宪法 -->
                 <div class="rules-drawer" v-if="showRules">
                     <div class="rules-grid">
                         <div class="rule-item">💵 <strong>单笔个股下限：</strong>≥ ¥{{ formatNumber(rules.min_single_stock_trade) }}（防5元佣金磨损）</div>
@@ -868,10 +754,7 @@
             </div>
         </header>
 
-        <!-- 加载 / 错误横幅 -->
-        <div v-if="loading" class="status-banner loading">
-            ⏳ 正在加载 stock_data.json ...
-        </div>
+        <div v-if="loading" class="status-banner loading">⏳ 正在加载 stock_data.json ...</div>
         <div v-if="loadError" class="status-banner error">
             <div style="flex:1;">⚠️ {{ loadError }}</div>
             <input type="file" accept=".json" @change="onFileChange" style="display:none" ref="fileInputErr">
@@ -879,7 +762,6 @@
             <button class="tool-btn" @click="fetchData">🔄 重试</button>
         </div>
 
-        <!-- 吸顶搜索与分类筛选条 -->
         <div class="control-bar-wrap">
             <div class="control-bar-inner">
                 <div class="toolbar-row">
@@ -888,17 +770,17 @@
                             type="text"
                             class="search-input"
                             v-model.trim="searchQuery"
-                            placeholder="🔍 搜索名称或行业（搜索自动跨全池）..."
+                            placeholder="🔍 搜索名称、代码或行业（自动跨全池）..."
                         />
                         <button v-if="searchQuery" class="search-clear" @click="searchQuery = ''">×</button>
                     </div>
-                    <button class="tool-btn success" @click="exportJson" title="导出最新 JSON（保留风控配置与调价）">
+                    <button class="tool-btn success" @click="exportJson" title="导出最新 JSON（保留元数据与调价）">
                         📥 <span class="btn-text-hide">导出</span>
                     </button>
                     <button class="tool-btn primary" @click="$refs.fileInputMain && $refs.fileInputMain.click()" title="导入本地 stock_data.json">
                         📂 <span class="btn-text-hide">导入</span>
                     </button>
-                    <button class="tool-btn icon-only" @click="fetchData" title="重新加载 stock_data.json">🔄</button>
+                    <button class="tool-btn icon-only" @click="fetchData" title="强制刷新最新 stock_data.json">🔄</button>
                     <input type="file" accept=".json" @change="onFileChange" style="display:none" ref="fileInputMain">
                 </div>
 
@@ -929,7 +811,6 @@
             </div>
         </div>
 
-        <!-- 股票卡片网格 -->
         <main class="cards-container">
             <div v-if="!loading && filteredStocks.length === 0" class="empty-state">
                 没有匹配当前筛选条件的标的，试试切换分类或取消“隐藏备选池”。
@@ -941,11 +822,11 @@
                 :key="stock.id"
                 :class="stock.category ? 'cat-' + stock.category : ''"
             >
-                <!-- 卡片头部：名称 + 分类/行业/优先级标签 -->
                 <div class="card-header">
                     <div style="min-width:0;">
                         <div class="stock-title-row">
                             <span class="stock-title">{{ stock.name }}</span>
+                            <span v-if="stock.symbol" class="symbol-code mono">{{ stock.symbol.toUpperCase() }}</span>
                             <span v-if="stock.category" class="tag" :class="getCategoryClass(stock.category)">
                                 {{ getCategoryLabel(stock.category) }}
                             </span>
@@ -966,7 +847,6 @@
                     </div>
                 </div>
 
-                <!-- 权限锁警示条 -->
                 <div v-if="stock.allow_auto_buy === false && stock.trade_mode === 'reverse_t_only'" class="lock-strip reverse-t">
                     <span>🔁</span> <span>已达仓位上限：锁死净买入，仅用固定筹码做“先卖后买”宽幅倒T</span>
                 </div>
@@ -977,7 +857,6 @@
                     <span>💤</span> <span>同赛道备选池：不与主选标的叠加开仓</span>
                 </div>
 
-                <!-- 现价模拟与核心指标面板 -->
                 <div class="price-dashboard">
                     <div class="price-left">
                         <div class="price-control">
@@ -1016,7 +895,6 @@
                     </div>
                 </div>
 
-                <!-- 布林带可视化位置进度条 -->
                 <div class="boll-visual" v-if="stock.boll && stock.boll.low_price && stock.boll.up_price">
                     <div class="boll-bar-labels mono">
                         <span>下轨 {{ stock.boll.low_price.toFixed(getDecimals(stock)) }}</span>
@@ -1025,11 +903,10 @@
                     </div>
                     <div class="boll-track">
                         <div class="boll-mid-tick"></div>
-                        <div class="boll-price-dot" :style="{ left: getBollPositionPct(stock) + '%' }" :title="'现价位置 ' + getBollPositionPct(stock).toFixed(0) + '%'"></div>
+                        <div class="boll-price-dot" :style="{ left: getBollPositionPct(stock) + '%' }"></div>
                     </div>
                 </div>
 
-                <!-- 五联技术坐标 -->
                 <div class="boll-container">
                     <div class="boll-box">
                         <div class="boll-label">周上轨</div>
@@ -1058,7 +935,6 @@
                     </div>
                 </div>
 
-                <!-- 网格档位表 -->
                 <div class="grid-section">
                     <div class="grid-header-bar">
                         <div class="grid-title">🎯 执行网格</div>
@@ -1089,9 +965,7 @@
                                         </span>
                                     </div>
                                 </td>
-                                <td class="price-col mono">
-                                    ¥{{ grid.price.toFixed(getDecimals(stock)) }}
-                                </td>
+                                <td class="price-col mono">¥{{ grid.price.toFixed(getDecimals(stock)) }}</td>
                                 <td v-if="stock.div > 0" class="yield-col mono">
                                     {{ grid.yield > 0 ? grid.yield.toFixed(2) + '%' : '--' }}
                                 </td>
@@ -1106,14 +980,12 @@
                     </div>
                 </div>
 
-                <!-- 策略纪律与动态提醒（独立展示，互不覆盖） -->
                 <div class="notes-stack">
                     <div class="note-box note-summary" v-if="stock.summary && stock.summary.trim() !== ''">
                         <span>💡</span>
                         <div><strong>执行纪律：</strong>{{ stock.summary }}</div>
                     </div>
 
-                    <!-- 仅对允许左侧买入的非强周期高息股展示击球提醒 -->
                     <div
                         class="note-box note-strike"
                         v-if="stock.div > 0 && stock.allow_auto_buy !== false && stock.category !== 'cyclical_event' && parseFloat(calcYield(stock.div, stock.price)) >= 5.2"
@@ -1122,7 +994,6 @@
                         <div>当前股息率已达 {{ calcYield(stock.div, stock.price) }}%，请结合周BOLL下轨与现金池（≥15%）确认是否按 ≥¥{{ formatNumber(rules.min_single_stock_trade) }} 建仓。</div>
                     </div>
 
-                    <!-- 单股超限提醒 -->
                     <div
                         class="note-box note-danger"
                         v-if="stock.hold_qty > 0 && stock.max_weight !== undefined && getAssetWeight(stock) > stock.max_weight"
@@ -1134,7 +1005,6 @@
                     </div>
                 </div>
 
-                <!-- 持仓底栏 -->
                 <div class="holding-footer" v-if="stock.hold_qty > 0 || stock.market_val > 0 || stock.hold_cost > 0">
                     <div class="summary-bar">
                         <div class="summary-item">
@@ -1197,7 +1067,10 @@
 
         createApp({
             setup() {
-                const totalAsset = ref(92312);
+                const totalAsset = ref(91031);
+                const cashBalance = ref(null);
+                const updatedAt = ref('');
+                const dataSource = ref('');
                 const rawPortfolioRules = ref(null);
                 const stocks = ref([]);
                 const searchQuery = ref('');
@@ -1225,10 +1098,15 @@
                     { key: 'broad_etf', label: '宽基ETF' }
                 ];
 
-                // ---------- 数据加载 ----------
                 const loadFromJson = (data) => {
-                    totalAsset.value = data.total_asset || 92312;
+                    totalAsset.value = data.total_asset || 91031;
+                    cashBalance.value = (data.cash_balance !== undefined && data.cash_balance !== null)
+                        ? Number(data.cash_balance)
+                        : null;
+                    updatedAt.value = data.updated_at || '';
+                    dataSource.value = data.data_source || '';
                     rawPortfolioRules.value = data.portfolio_rules || null;
+
                     const list = (data.stocks || []).map((s, i) => ({
                         ...s,
                         id: i,
@@ -1248,7 +1126,7 @@
                 const fetchData = () => {
                     loading.value = true;
                     loadError.value = '';
-                    fetch('./stock_data.json', { cache: 'no-cache' })
+                    fetch('./stock_data.json?t=' + Date.now(), { cache: 'no-store' })
                         .then(res => {
                             if (!res.ok) throw new Error('HTTP ' + res.status);
                             return res.json();
@@ -1262,7 +1140,14 @@
 
                 fetchData();
 
-                // ---------- 导入 / 导出 ----------
+                const isDataStale = computed(() => {
+                    if (!updatedAt.value) return false;
+                    const parsed = new Date(updatedAt.value.replace(' ', 'T') + '+08:00');
+                    if (isNaN(parsed.getTime())) return false;
+                    const diffDays = (Date.now() - parsed.getTime()) / (1000 * 60 * 60 * 24);
+                    return diffDays > 10;
+                });
+
                 const onFileChange = (e) => {
                     const file = e.target.files && e.target.files[0];
                     if (!file) return;
@@ -1283,11 +1168,13 @@
 
                 const exportJson = () => {
                     const payload = {
-                        total_asset: totalAsset.value
+                        total_asset: Math.round(effectiveTotalAsset.value * 100) / 100
                     };
-                    if (rawPortfolioRules.value) {
-                        payload.portfolio_rules = rawPortfolioRules.value;
-                    }
+                    if (cashBalance.value !== null) payload.cash_balance = cashBalance.value;
+                    if (updatedAt.value) payload.updated_at = updatedAt.value;
+                    if (dataSource.value) payload.data_source = dataSource.value;
+                    if (rawPortfolioRules.value) payload.portfolio_rules = rawPortfolioRules.value;
+
                     payload.stocks = stocks.value.map(s => ({
                         ...s,
                         price: roundPrice(s),
@@ -1304,7 +1191,6 @@
                     URL.revokeObjectURL(url);
                 };
 
-                // ---------- 账户与风控汇总 ----------
                 const getStockMarketVal = (stock) => {
                     const qty = stock.hold_qty || 0;
                     if (qty <= 0) return 0;
@@ -1316,16 +1202,25 @@
                     return stocks.value.reduce((sum, s) => sum + getStockMarketVal(s), 0);
                 });
 
-                const cashVal = computed(() => Math.max(0, totalAsset.value - totalMarketVal.value));
+                // 优先采用 cash_balance 驱动口径，兼容旧版仅 total_asset 的文件
+                const cashVal = computed(() => {
+                    if (cashBalance.value !== null) return Math.max(0, cashBalance.value);
+                    return Math.max(0, totalAsset.value - totalMarketVal.value);
+                });
+
+                const effectiveTotalAsset = computed(() => {
+                    if (cashBalance.value !== null) return totalMarketVal.value + cashBalance.value;
+                    return totalAsset.value;
+                });
 
                 const cashRatio = computed(() => {
-                    if (totalAsset.value <= 0) return 0;
-                    return cashVal.value / totalAsset.value;
+                    if (effectiveTotalAsset.value <= 0) return 0;
+                    return cashVal.value / effectiveTotalAsset.value;
                 });
 
                 const totalPositionPct = computed(() => {
-                    if (totalAsset.value <= 0) return 0;
-                    return (totalMarketVal.value / totalAsset.value) * 100;
+                    if (effectiveTotalAsset.value <= 0) return 0;
+                    return (totalMarketVal.value / effectiveTotalAsset.value) * 100;
                 });
 
                 const activeHoldingsCount = computed(() => {
@@ -1333,20 +1228,20 @@
                 });
 
                 const getAssetWeight = (stock) => {
-                    if (totalAsset.value <= 0) return 0;
-                    return getStockMarketVal(stock) / totalAsset.value;
+                    if (effectiveTotalAsset.value <= 0) return 0;
+                    return getStockMarketVal(stock) / effectiveTotalAsset.value;
                 };
 
                 const cyclicalWeight = computed(() => {
-                    if (totalAsset.value <= 0) return 0;
+                    if (effectiveTotalAsset.value <= 0) return 0;
                     const val = stocks.value
                         .filter(s => s.category === 'cyclical_event' && (s.hold_qty || 0) > 0)
                         .reduce((sum, s) => sum + getStockMarketVal(s), 0);
-                    return val / totalAsset.value;
+                    return val / effectiveTotalAsset.value;
                 });
 
                 const overWeightCyclicalSectors = computed(() => {
-                    if (totalAsset.value <= 0) return [];
+                    if (effectiveTotalAsset.value <= 0) return [];
                     const map = {};
                     stocks.value.forEach(s => {
                         if (s.category === 'cyclical_event' && (s.hold_qty || 0) > 0) {
@@ -1355,7 +1250,7 @@
                         }
                     });
                     return Object.entries(map)
-                        .map(([industry, val]) => ({ industry, weight: val / totalAsset.value }))
+                        .map(([industry, val]) => ({ industry, weight: val / effectiveTotalAsset.value }))
                         .filter(item => item.weight > rules.value.max_single_cyclical_sector_weight);
                 });
 
@@ -1367,7 +1262,6 @@
                     );
                 });
 
-                // ---------- 筛选与排序 ----------
                 const matchesTab = (stock, tabKey) => {
                     if (tabKey === 'all') return true;
                     if (tabKey === 'holdings') return (stock.hold_qty || 0) > 0;
@@ -1388,8 +1282,9 @@
                     let list = stocks.value.filter(s => {
                         if (q) {
                             const nameHit = (s.name || '').toLowerCase().includes(q);
+                            const symHit = (s.symbol || '').toLowerCase().includes(q);
                             const indHit = (s.industry || '').toLowerCase().includes(q);
-                            return nameHit || indHit;
+                            return nameHit || symHit || indHit;
                         }
                         if (hideBackup.value && s.priority === 'backup' && (s.hold_qty || 0) === 0 && activeTab.value !== 'holdings') {
                             return false;
@@ -1409,7 +1304,6 @@
                     return list;
                 });
 
-                // ---------- 价格、精度与模拟 ----------
                 const getDecimals = (stock) => (stock && stock.price_decimals) ? stock.price_decimals : 2;
                 const getStep = (stock) => Math.pow(10, -getDecimals(stock));
 
@@ -1462,7 +1356,6 @@
                 const adjustPriceUp = (stock) => adjustPrice(stock, getStep(stock));
                 const adjustPriceDown = (stock) => adjustPrice(stock, -getStep(stock));
 
-                // ---------- 股息、BOLL与MA250计算 ----------
                 const calcYield = (div, price) => {
                     if (!price || price <= 0 || !div) return '0.00';
                     return ((div / price) * 100).toFixed(2);
@@ -1504,7 +1397,6 @@
                         : 'color: var(--down-green); font-weight: 600;';
                 };
 
-                // ---------- 分类与网格动作语义 ----------
                 const getCategoryLabel = (cat) => ({
                     core_dividend: '核心红利',
                     tactical_dividend: '红利波段',
@@ -1539,29 +1431,21 @@
                     return 'action-watch';
                 };
 
-                // 智能双向触发判断（向下兼容旧版无 action 的 JSON）
                 const getGridRowClass = (stock, grid) => {
                     const p = stock.price;
                     if (!p || p <= 0) return '';
                     const eps = getStep(stock) * 0.5;
 
-                    if (grid.action === 'sell') {
-                        return p + eps >= grid.price ? 'row-triggered-sell' : '';
-                    }
-                    if (grid.action === 'reduce') {
-                        return p + eps >= grid.price ? 'row-triggered-reduce' : '';
-                    }
+                    if (grid.action === 'sell') return p + eps >= grid.price ? 'row-triggered-sell' : '';
+                    if (grid.action === 'reduce') return p + eps >= grid.price ? 'row-triggered-reduce' : '';
                     if (grid.action === 'buy') {
                         if (p - eps <= grid.price) {
                             return stock.trade_mode === 'reverse_t_only' ? 'row-triggered-rt' : 'row-triggered-buy';
                         }
                         return '';
                     }
-                    if (grid.action === 'watch_only') {
-                        return p - eps <= grid.price ? 'row-triggered-watch' : '';
-                    }
+                    if (grid.action === 'watch_only') return p - eps <= grid.price ? 'row-triggered-watch' : '';
 
-                    // 兼容旧版 JSON：按股息率触发
                     if (stock.div > 0 && grid.yield > 0) {
                         const currY = Math.round((stock.div / p) * 10000) / 100;
                         return currY >= grid.yield ? 'row-triggered-buy' : '';
@@ -1571,7 +1455,6 @@
 
                 const getDistance = (stock, grid) => {
                     if (!stock.price || stock.price <= 0) return '--';
-                    const dec = getDecimals(stock);
                     const diff = grid.price - stock.price;
                     const pct = (diff / stock.price) * 100;
                     if (Math.abs(diff) < getStep(stock) * 0.5) return '● 已触达';
@@ -1587,7 +1470,8 @@
                 };
 
                 return {
-                    totalAsset, totalMarketVal, cashVal, cashRatio, totalPositionPct,
+                    effectiveTotalAsset, totalMarketVal, cashVal, cashRatio, totalPositionPct,
+                    updatedAt, dataSource, isDataStale,
                     activeHoldingsCount, cyclicalWeight, overWeightCyclicalSectors, isPortfolioHealthy,
                     rules, showRules, categoryTabs, activeTab, hideBackup, sortHoldingsFirst, getTabCount,
                     stocks, filteredStocks, searchQuery,
