@@ -1,1 +1,37 @@
+name: Weekly Stock Data Update
 
+on:
+  schedule:
+    # 每周五 UTC 08:15 = 北京时间 16:15（A股收盘后）
+    - cron: '15 8 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stock-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests akshare
+
+      - name: Run stock data updater
+        run: python update_data.py
+
+      - name: Commit and push updated JSON
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: auto update weekly stock_data.json"
+          file_pattern: stock_data.json
