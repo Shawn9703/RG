@@ -1,6 +1,6 @@
 {
   "total_asset": 91447.31,
-  "cash_balance": 1416.11,
+  "cash_balance": 7279.03,
   "updated_at": "2026-12-27 13:14:36",
   "data_source": "tencent",
   "portfolio_rules": {
@@ -179,7 +179,7 @@
       "allow_auto_buy": false,
       "div": 1.266,
       "ma250": 26.94,
-      "price": 19.39,
+      "price": 19.20,
       "boll": {
         "up_price": 28.65,
         "mid_price": 23.76,
@@ -206,9 +206,9 @@
           "label": "周下轨向下开口（严禁补仓）"
         }
       ],
-      "hold_qty": 1000,
-      "market_val": 19390.0,
-      "hold_cost": 23.613,
+      "hold_qty": 700,
+      "market_val": 13440.0,
+      "hold_cost": 25.357,
       "summary": "强周期只减不增：单股占21.3%严重超限，且周下轨已下移至18.86呈向下开口，严禁按静态股息左侧补仓！反弹至23.0-23.8（月/周中轨）果断减400-500股回笼现金。",
       "base_price": 19.39
     },
