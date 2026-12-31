@@ -1,7 +1,7 @@
 {
-  "total_asset": 93352.3,
+  "total_asset": 93344.2,
   "cash_balance": 10378.2,
-  "updated_at": "2026-12-27 13:14:36",
+  "updated_at": "2026-12-31 23:51:09",
   "data_source": "tencent",
   "portfolio_rules": {
     "min_cash_ratio": 0.15,
@@ -50,14 +50,14 @@
       "max_weight": 0.2,
       "allow_auto_buy": true,
       "div": 2.73,
-      "ma250": 55.65,
-      "price": 54.93,
+      "ma250": 55.5,
+      "price": 56.66,
       "boll": {
-        "up_price": 56.92,
-        "mid_price": 53.84,
-        "low_price": 50.76
+        "up_price": 57.1,
+        "mid_price": 54.13,
+        "low_price": 51.16
       },
-      "boll_month_mid": 54.88,
+      "boll_month_mid": 54.97,
       "grids": [
         {
           "price": 78.0,
@@ -106,7 +106,7 @@
       "market_val": 11332.0,
       "hold_cost": 52.006,
       "summary": "核心底仓：已收复月布林中轨(54.88)并逼近年线(55.65)，52.5-68.25为静默收息区不动；等68-73元卖100股，仅破下轨至48.75/45.5再按宽幅补仓。",
-      "base_price": 54.93
+      "base_price": 56.66
     },
     {
       "id": 1,
@@ -120,14 +120,14 @@
       "max_weight": 0.25,
       "allow_auto_buy": true,
       "div": 0.18,
-      "ma250": 8.97,
-      "price": 9.73,
+      "ma250": 8.99,
+      "price": 9.94,
       "boll": {
-        "up_price": 10.2,
-        "mid_price": 9.35,
-        "low_price": 8.5
+        "up_price": 10.25,
+        "mid_price": 9.41,
+        "low_price": 8.57
       },
-      "boll_month_mid": 8.92,
+      "boll_month_mid": 8.93,
       "grids": [
         {
           "price": 11.5,
@@ -164,7 +164,7 @@
       "market_val": 23856.0,
       "hold_cost": 7.718,
       "summary": "5-10年新长江电力铁底仓：1800股3年以上不动，600股作双档机动（10.50与11.50各卖300股）；回调≥12%-15%回踩年线/周下轨(8.50附近)再接回，不做5%窄幅短差。",
-      "base_price": 9.73
+      "base_price": 9.94
     },
     {
       "id": 2,
@@ -178,14 +178,14 @@
       "max_weight": 0.15,
       "allow_auto_buy": false,
       "div": 1.266,
-      "ma250": 26.94,
-      "price": 19.20,
+      "ma250": 26.83,
+      "price": 19.93,
       "boll": {
-        "up_price": 28.65,
-        "mid_price": 23.76,
-        "low_price": 18.86
+        "up_price": 28.64,
+        "mid_price": 23.5,
+        "low_price": 18.36
       },
-      "boll_month_mid": 23.44,
+      "boll_month_mid": 23.47,
       "grids": [
         {
           "price": 26.94,
@@ -210,7 +210,7 @@
       "market_val": 13951.0,
       "hold_cost": 25.395,
       "summary": "强周期只减不增：单股占21.3%严重超限，且周下轨已下移至18.86呈向下开口，严禁按静态股息左侧补仓！反弹至23.0-23.8（月/周中轨）果断减400-500股回笼现金。",
-      "base_price": 19.39
+      "base_price": 19.93
     },
     {
       "id": 3,
@@ -224,14 +224,14 @@
       "max_weight": 0.15,
       "allow_auto_buy": true,
       "div": 0.241,
-      "ma250": 5.01,
-      "price": 5.32,
+      "ma250": 5.0,
+      "price": 5.58,
       "boll": {
-        "up_price": 5.6,
-        "mid_price": 5.32,
-        "low_price": 5.03
+        "up_price": 5.63,
+        "mid_price": 5.34,
+        "low_price": 5.06
       },
-      "boll_month_mid": 4.88,
+      "boll_month_mid": 4.89,
       "grids": [
         {
           "price": 6.03,
@@ -268,7 +268,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "电力波段主选（优于华能）：若重新开仓须单笔≥5000元，禁止100股碎卖；4.82以下建仓，5.67以上分2笔退出。",
-      "base_price": 5.32
+      "base_price": 5.58
     },
     {
       "id": 4,
@@ -282,14 +282,14 @@
       "max_weight": 0.2,
       "allow_auto_buy": true,
       "div": 1.16071,
-      "ma250": 21.83,
-      "price": 23.25,
+      "ma250": 21.78,
+      "price": 23.52,
       "boll": {
-        "up_price": 23.84,
-        "mid_price": 21.47,
-        "low_price": 19.1
+        "up_price": 24.12,
+        "mid_price": 21.6,
+        "low_price": 19.09
       },
-      "boll_month_mid": 22.79,
+      "boll_month_mid": 22.8,
       "grids": [
         {
           "price": 33.16,
@@ -326,7 +326,7 @@
       "market_val": 9408.0,
       "hold_cost": 20.178,
       "summary": "核心收息底仓：彻底退出短线网格，20-29元区间只拿分红不做小波段，避免再次提前卖飞。",
-      "base_price": 23.25
+      "base_price": 23.52
     },
     {
       "id": 5,
@@ -340,14 +340,14 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 1.45,
-      "ma250": 25.34,
-      "price": 27.02,
+      "ma250": 25.35,
+      "price": 27.26,
       "boll": {
-        "up_price": 27.24,
-        "mid_price": 24.77,
-        "low_price": 22.31
+        "up_price": 27.61,
+        "mid_price": 24.91,
+        "low_price": 22.21
       },
-      "boll_month_mid": 24.91,
+      "boll_month_mid": 24.92,
       "grids": [
         {
           "price": 36.25,
@@ -384,7 +384,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "消费备选池（当前不与海尔重叠开仓）：严禁日内微利做T，仅大跌至6.0%-6.5%股息区且现金充足时考虑。",
-      "base_price": 27.02
+      "base_price": 27.26
     },
     {
       "id": 6,
@@ -398,14 +398,14 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 1.32,
-      "ma250": 26.82,
-      "price": 34.16,
+      "ma250": 26.93,
+      "price": 34.69,
       "boll": {
-        "up_price": 35.79,
-        "mid_price": 29.2,
-        "low_price": 22.61
+        "up_price": 36.41,
+        "mid_price": 29.68,
+        "low_price": 22.96
       },
-      "boll_month_mid": 26.87,
+      "boll_month_mid": 26.89,
       "grids": [
         {
           "price": 37.71,
@@ -442,7 +442,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "消费备选池：现价偏高远离年线，绝不追涨；只等回调至5.0%股息（年线26.4附近）再评估。",
-      "base_price": 34.16
+      "base_price": 34.69
     },
     {
       "id": 7,
@@ -456,14 +456,14 @@
       "max_weight": 0.2,
       "allow_auto_buy": true,
       "div": 2.046,
-      "ma250": 39.38,
-      "price": 44.09,
+      "ma250": 39.46,
+      "price": 44.85,
       "boll": {
-        "up_price": 44.92,
-        "mid_price": 41.77,
-        "low_price": 38.62
+        "up_price": 45.12,
+        "mid_price": 42.09,
+        "low_price": 39.06
       },
-      "boll_month_mid": 39.81,
+      "boll_month_mid": 39.84,
       "grids": [
         {
           "price": 51.15,
@@ -500,7 +500,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "银行唯一主选（替代工行/交行）：回接须等5.5%股息（37.2以下），且买入后尽量持股满1年规避高额红利税。",
-      "base_price": 44.09
+      "base_price": 44.85
     },
     {
       "id": 8,
@@ -515,13 +515,13 @@
       "allow_auto_buy": false,
       "div": 0.37,
       "ma250": 7.15,
-      "price": 7.43,
+      "price": 7.74,
       "boll": {
-        "up_price": 8.09,
-        "mid_price": 7.27,
-        "low_price": 6.45
+        "up_price": 8.13,
+        "mid_price": 7.32,
+        "low_price": 6.5
       },
-      "boll_month_mid": 7.07,
+      "boll_month_mid": 7.09,
       "grids": [
         {
           "price": 9.25,
@@ -558,7 +558,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "火电备选（受煤价周期影响大，优先看国电/核电）：若操作须重仓≥5000元，按5.5%-6.0%宽档进出，不拆100股。",
-      "base_price": 7.43
+      "base_price": 7.74
     },
     {
       "id": 9,
@@ -572,14 +572,14 @@
       "max_weight": 0.2,
       "allow_auto_buy": true,
       "div": 1.0,
-      "ma250": 27.57,
-      "price": 30.91,
+      "ma250": 27.64,
+      "price": 31.17,
       "boll": {
-        "up_price": 31.88,
-        "mid_price": 29.48,
-        "low_price": 27.07
+        "up_price": 32.05,
+        "mid_price": 29.63,
+        "low_price": 27.2
       },
-      "boll_month_mid": 27.54,
+      "boll_month_mid": 27.55,
       "grids": [
         {
           "price": 33.33,
@@ -616,7 +616,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "顶级类债核心备选：现价无性价比，耐心等回踩27元（下轨/年线共振）且现金充足时再配置。",
-      "base_price": 30.91
+      "base_price": 31.17
     },
     {
       "id": 10,
@@ -630,14 +630,14 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 0.77,
-      "ma250": 15.03,
-      "price": 18.33,
+      "ma250": 15.1,
+      "price": 19.13,
       "boll": {
-        "up_price": 18.66,
-        "mid_price": 16.72,
-        "low_price": 14.78
+        "up_price": 18.96,
+        "mid_price": 16.93,
+        "low_price": 14.89
       },
-      "boll_month_mid": 14.66,
+      "boll_month_mid": 14.7,
       "grids": [
         {
           "price": 20.53,
@@ -668,7 +668,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "强周期航运备选：严禁按历史高股息接飞刀，严禁除权前短线抢权吃20%红利税。",
-      "base_price": 18.33
+      "base_price": 19.13
     },
     {
       "id": 11,
@@ -682,14 +682,14 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 0.51,
-      "ma250": 10.95,
-      "price": 12.66,
+      "ma250": 11.01,
+      "price": 12.95,
       "boll": {
-        "up_price": 13.88,
-        "mid_price": 11.91,
-        "low_price": 9.94
+        "up_price": 13.93,
+        "mid_price": 12.04,
+        "low_price": 10.15
       },
-      "boll_month_mid": 10.09,
+      "boll_month_mid": 10.1,
       "grids": [
         {
           "price": 14.57,
@@ -726,7 +726,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "油气备选（已持海油，不双持）：仅当未来清仓海油后、且跌回10.2以下时作为替代选项。",
-      "base_price": 12.66
+      "base_price": 12.95
     },
     {
       "id": 12,
@@ -740,14 +740,14 @@
       "max_weight": 0.12,
       "allow_auto_buy": true,
       "div": 1.45,
-      "ma250": 32.63,
-      "price": 30.83,
+      "ma250": 32.7,
+      "price": 31.78,
       "boll": {
         "up_price": 35.53,
         "mid_price": 32.01,
-        "low_price": 28.5
+        "low_price": 28.49
       },
-      "boll_month_mid": 30.04,
+      "boll_month_mid": 30.09,
       "grids": [
         {
           "price": 38.67,
@@ -784,7 +784,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "油气唯一主选：已重回月中轨(30.04)上方，不做3%-5%微利！二选一：要么等33.5-34.5一次性波段清仓回笼现金，要么跌至28.5下轨补100股转长持收息。",
-      "base_price": 30.83
+      "base_price": 31.78
     },
     {
       "id": 13,
@@ -798,14 +798,14 @@
       "max_weight": 0.15,
       "allow_auto_buy": true,
       "div": 2.01,
-      "ma250": 44.62,
-      "price": 51.63,
+      "ma250": 44.84,
+      "price": 52.49,
       "boll": {
-        "up_price": 53.48,
-        "mid_price": 48.54,
-        "low_price": 43.61
+        "up_price": 53.67,
+        "mid_price": 48.98,
+        "low_price": 44.29
       },
-      "boll_month_mid": 41.9,
+      "boll_month_mid": 41.95,
       "grids": [
         {
           "price": 57.43,
@@ -842,7 +842,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "煤炭高息主选：现价51元贴近上轨不追，等跌破年线（44.7元/4.5%股息以下）再纳入配置。",
-      "base_price": 51.63
+      "base_price": 52.49
     },
     {
       "id": 14,
@@ -856,14 +856,14 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 0,
-      "ma250": 1529.71,
-      "price": 1234.62,
+      "ma250": 1528.32,
+      "price": 1238.45,
       "boll": {
-        "up_price": 1778.55,
-        "mid_price": 1434.43,
-        "low_price": 1090.32
+        "up_price": 1737.88,
+        "mid_price": 1410.47,
+        "low_price": 1083.06
       },
-      "boll_month_mid": 1420.18,
+      "boll_month_mid": 1420.37,
       "grids": [
         {
           "price": 1680.0,
@@ -900,7 +900,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "成长宽基备选（与创业板高度相关）：已重仓创业板ETF，期间不开科创50避免双倍成长波动。",
-      "base_price": 1234.62
+      "base_price": 1238.45
     },
     {
       "id": 15,
@@ -914,15 +914,15 @@
       "max_weight": 0.15,
       "allow_auto_buy": true,
       "div": 0.123,
-      "ma250": 4.586,
-      "price": 3.978,
+      "ma250": 4.578,
+      "price": 4.07,
       "price_decimals": 3,
       "boll": {
-        "up_price": 4.836,
-        "mid_price": 4.313,
-        "low_price": 3.79
+        "up_price": 4.776,
+        "mid_price": 4.28,
+        "low_price": 3.784
       },
-      "boll_month_mid": 4.459,
+      "boll_month_mid": 4.463,
       "grids": [
         {
           "price": 4.88,
@@ -956,10 +956,10 @@
         }
       ],
       "hold_qty": 1000,
-      "market_val": 4067.0,
+      "market_val": 4070.0,
       "hold_cost": 4.477,
       "summary": "大盘底仓躺平不动：仓位轻亏损可控，不做短线；仅当跌破3.82下轨且现金池恢复≥15%后补1000份。",
-      "base_price": 3.978
+      "base_price": 4.07
     },
     {
       "id": 16,
@@ -973,15 +973,15 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 0,
-      "ma250": 3.302,
-      "price": 2.206,
+      "ma250": 3.288,
+      "price": 2.24,
       "price_decimals": 3,
       "boll": {
-        "up_price": 3.853,
-        "mid_price": 2.851,
-        "low_price": 1.85
+        "up_price": 3.745,
+        "mid_price": 2.781,
+        "low_price": 1.818
       },
-      "boll_month_mid": 3.049,
+      "boll_month_mid": 3.05,
       "grids": [
         {
           "price": 3.3,
@@ -1021,10 +1021,10 @@
         }
       ],
       "hold_qty": 3700,
-      "market_val": 8299.1,
+      "market_val": 8288.0,
       "hold_cost": 2.809,
       "summary": "已触及3700份上限，收盘严守≤3700份！2700份底仓不动，固定1000份用30m/5m SKDJ做倒T为主（目标差价0.025-0.035元、约25-35元/轮）；正T须14:45前日内平仓，周下轨已下移至1.850切忌抄底扩仓。",
-      "base_price": 2.206
+      "base_price": 2.24
     },
     {
       "id": 17,
@@ -1038,15 +1038,15 @@
       "max_weight": 0.1,
       "allow_auto_buy": true,
       "div": 0,
-      "ma250": 9.134,
-      "price": 7.407,
+      "ma250": 9.103,
+      "price": 7.3,
       "price_decimals": 3,
       "boll": {
-        "up_price": 9.775,
-        "mid_price": 8.33,
-        "low_price": 6.884
+        "up_price": 9.732,
+        "mid_price": 8.247,
+        "low_price": 6.762
       },
-      "boll_month_mid": 8.664,
+      "boll_month_mid": 8.659,
       "grids": [
         {
           "price": 9.8,
@@ -1089,7 +1089,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "避险对冲卫星仓：按7%-8%等比网格运作；需先等现金池恢复至15%以上、且价格回踩7.00下轨再考虑建仓。",
-      "base_price": 7.407
+      "base_price": 7.3
     },
     {
       "id": 18,
@@ -1104,13 +1104,13 @@
       "allow_auto_buy": false,
       "div": 1.4,
       "ma250": 30.77,
-      "price": 27.4,
+      "price": 28.15,
       "boll": {
-        "up_price": 31.1,
-        "mid_price": 27.37,
-        "low_price": 23.64
+        "up_price": 31.04,
+        "mid_price": 27.35,
+        "low_price": 23.65
       },
-      "boll_month_mid": 28.85,
+      "boll_month_mid": 28.89,
       "grids": [
         {
           "price": 35.0,
@@ -1138,10 +1138,10 @@
         }
       ],
       "hold_qty": 300,
-      "market_val":8445.0,
+      "market_val": 8445.0,
       "hold_cost": 26.63,
       "summary": "春耕+厄尔尼诺事件仓：28.70前置月线中轨(28.85)先卖100股，回笼现金直入GC001不回接；余200股等30.5-30.9共振年线一次性清仓，2027年5月底硬性时间止损。",
-      "base_price": 27.4
+      "base_price": 28.15
     },
     {
       "id": 19,
@@ -1155,12 +1155,12 @@
       "max_weight": 0.15,
       "allow_auto_buy": false,
       "div": 0.32,
-      "ma250": 7.63,
-      "price": 8.96,
+      "ma250": 7.65,
+      "price": 8.9,
       "boll": {
         "up_price": 9.52,
-        "mid_price": 8.39,
-        "low_price": 7.25
+        "mid_price": 8.46,
+        "low_price": 7.4
       },
       "boll_month_mid": 7.47,
       "grids": [
@@ -1199,7 +1199,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "银行备选池（优先招行，不与招行同时开仓）：现价股息偏低，仅回踩4.5%-5.0%区再关注。",
-      "base_price": 8.96
+      "base_price": 8.9
     },
     {
       "id": 20,
@@ -1213,14 +1213,14 @@
       "max_weight": 0.15,
       "allow_auto_buy": false,
       "div": 0.3364,
-      "ma250": 7.05,
-      "price": 8.85,
+      "ma250": 7.08,
+      "price": 8.93,
       "boll": {
-        "up_price": 9.37,
-        "mid_price": 7.92,
-        "low_price": 6.47
+        "up_price": 9.43,
+        "mid_price": 8.03,
+        "low_price": 6.64
       },
-      "boll_month_mid": 7.05,
+      "boll_month_mid": 7.06,
       "grids": [
         {
           "price": 9.61,
@@ -1257,7 +1257,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "银行备选池（优先招行）：已合并密集碎档，杜绝隔日赚1分钱倒贴佣金的短打操作。",
-      "base_price": 8.85
+      "base_price": 8.93
     },
     {
       "id": 21,
@@ -1271,14 +1271,14 @@
       "max_weight": 0.15,
       "allow_auto_buy": true,
       "div": 4.7112,
-      "ma250": 94.69,
-      "price": 104.65,
+      "ma250": 94.83,
+      "price": 106.52,
       "boll": {
-        "up_price": 109.08,
-        "mid_price": 99.95,
-        "low_price": 90.82
+        "up_price": 109.81,
+        "mid_price": 100.52,
+        "low_price": 91.22
       },
-      "boll_month_mid": 97.68,
+      "boll_month_mid": 97.77,
       "grids": [
         {
           "price": 125.63,
@@ -1315,7 +1315,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "运营商唯一主选（100股即1万元，天然免佣金磨损）：等回踩5.0%股息（94元/年线）再考虑配置。",
-      "base_price": 104.65
+      "base_price": 106.52
     },
     {
       "id": 22,
@@ -1329,11 +1329,11 @@
       "max_weight": 0.1,
       "allow_auto_buy": false,
       "div": 0.251,
-      "ma250": 6.09,
-      "price": 7.15,
+      "ma250": 6.11,
+      "price": 7.25,
       "boll": {
-        "up_price": 7.41,
-        "mid_price": 6.65,
+        "up_price": 7.48,
+        "mid_price": 6.69,
         "low_price": 5.89
       },
       "boll_month_mid": 6.38,
@@ -1373,7 +1373,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "运营商备选池（优先中国移动）：现价远离年线，仅跌破下轨5.58以下时作为小额替代观察。",
-      "base_price": 7.15
+      "base_price": 7.25
     },
     {
       "id": 23,
@@ -1387,12 +1387,12 @@
       "max_weight": 0.0,
       "allow_auto_buy": false,
       "div": 0.37,
-      "ma250": 6.78,
-      "price": 4.45,
+      "ma250": 6.74,
+      "price": 4.52,
       "boll": {
-        "up_price": 6.91,
-        "mid_price": 5.52,
-        "low_price": 4.13
+        "up_price": 6.86,
+        "mid_price": 5.44,
+        "low_price": 4.01
       },
       "boll_month_mid": 6.1,
       "grids": [
@@ -1419,7 +1419,7 @@
       "market_val": 3616.0,
       "hold_cost": 5.714,
       "summary": "同赛道重叠清仓标的：周下轨下移至4.13呈空头开口，严禁4.13接回已卖500股！彻底忘掉5.714摊薄成本，反弹至4.90-5.05一次性清掉剩余800股，现金转入GC001不换股。",
-      "base_price": 4.45
+      "base_price": 4.52
     }
   ]
 }
