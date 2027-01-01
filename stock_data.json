@@ -1,7 +1,7 @@
 {
-  "total_asset": 93344.2,
+  "total_asset": 93352.3,
   "cash_balance": 10378.2,
-  "updated_at": "2026-12-31 23:51:09",
+  "updated_at": "2027-01-02 00:40:43",
   "data_source": "tencent",
   "portfolio_rules": {
     "min_cash_ratio": 0.15,
@@ -915,7 +915,7 @@
       "allow_auto_buy": true,
       "div": 0.123,
       "ma250": 4.578,
-      "price": 4.07,
+      "price": 4.067,
       "price_decimals": 3,
       "boll": {
         "up_price": 4.776,
@@ -956,10 +956,10 @@
         }
       ],
       "hold_qty": 1000,
-      "market_val": 4070.0,
+      "market_val": 4067.0,
       "hold_cost": 4.477,
       "summary": "大盘底仓躺平不动：仓位轻亏损可控，不做短线；仅当跌破3.82下轨且现金池恢复≥15%后补1000份。",
-      "base_price": 4.07
+      "base_price": 4.067
     },
     {
       "id": 16,
@@ -974,7 +974,7 @@
       "allow_auto_buy": false,
       "div": 0,
       "ma250": 3.288,
-      "price": 2.24,
+      "price": 2.243,
       "price_decimals": 3,
       "boll": {
         "up_price": 3.745,
@@ -1021,10 +1021,10 @@
         }
       ],
       "hold_qty": 3700,
-      "market_val": 8288.0,
+      "market_val": 8299.1,
       "hold_cost": 2.809,
       "summary": "已触及3700份上限，收盘严守≤3700份！2700份底仓不动，固定1000份用30m/5m SKDJ做倒T为主（目标差价0.025-0.035元、约25-35元/轮）；正T须14:45前日内平仓，周下轨已下移至1.850切忌抄底扩仓。",
-      "base_price": 2.24
+      "base_price": 2.243
     },
     {
       "id": 17,
@@ -1039,7 +1039,7 @@
       "allow_auto_buy": true,
       "div": 0,
       "ma250": 9.103,
-      "price": 7.3,
+      "price": 7.297,
       "price_decimals": 3,
       "boll": {
         "up_price": 9.732,
@@ -1089,7 +1089,7 @@
       "market_val": 0,
       "hold_cost": 0,
       "summary": "避险对冲卫星仓：按7%-8%等比网格运作；需先等现金池恢复至15%以上、且价格回踩7.00下轨再考虑建仓。",
-      "base_price": 7.3
+      "base_price": 7.297
     },
     {
       "id": 18,
